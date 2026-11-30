@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
-import { Share2, MessageCircle, X, Copy } from "lucide-react";
+import { Share2, MessageCircle, X, Copy, UsersRound } from "lucide-react";
 export function FloatingActions() {
   const dialog = useRef<HTMLDialogElement>(null);
   const opener = useRef<HTMLButtonElement>(null);
@@ -97,6 +97,19 @@ export function FloatingActions() {
         }
         aria-label="Ações rápidas"
       >
+        <a
+          className="dock-community"
+          href="https://profile.google/@canalsupremavideos"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <UsersRound size={21} aria-hidden="true" />
+          <span>
+            <strong>Comunidade Suprema</strong>
+            <small>Mais de 50 mil seguidores nas redes</small>
+          </span>
+          <span aria-hidden="true">↗</span>
+        </a>
         <button ref={opener} onClick={open} aria-haspopup="dialog">
           <Share2 size={19} aria-hidden="true" />
           Compartilhar
