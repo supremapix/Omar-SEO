@@ -25,6 +25,12 @@ export default function Resultados() {
           usadas como comprovação.
         </p>
       </header>
+      <section id="familia-flix" aria-labelledby="familia-flix-titulo">
+        <p className="eyebrow">PROJETO PUBLICADO</p>
+        <h2 id="familia-flix-titulo">Família Flix</h2>
+        <p>Site de vendas criado pela Suprema Mídia, com identidade visual própria, conteúdo organizado por planos e diretório do Paraná. A publicação é um projeto de implementação; ainda não é uma evidência de posição nas buscas.</p>
+        <a href="https://familiaflix.site1.digital/" target="_blank" rel="noopener noreferrer">Visitar o site da Família Flix</a>
+      </section>
       <section id="busca-organica" aria-labelledby="busca-organica-titulo">
         <h2 id="busca-organica-titulo">Resultados na busca orgânica do Google</h2>
         <p>Um resultado orgânico é um link não patrocinado exibido na pesquisa. Analise a consulta, a página que aparece e o contexto da captura, sem confundir o resultado com anúncio, Maps ou resposta de IA.</p>
