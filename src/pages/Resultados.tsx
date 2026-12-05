@@ -31,6 +31,12 @@ export default function Resultados() {
         <p>Site de vendas criado pela Suprema Mídia, com identidade visual própria, conteúdo organizado por planos e diretório do Paraná. A publicação é um projeto de implementação; ainda não é uma evidência de posição nas buscas.</p>
         <a href="https://familiaflix.site1.digital/" target="_blank" rel="noopener noreferrer">Visitar o site da Família Flix</a>
       </section>
+      <section id="carplus-autos-lp" aria-labelledby="carplus-autos-lp-title">
+        <p className="eyebrow">PROJETO PUBLICADO · LANDING PAGE</p>
+        <h2 id="carplus-autos-lp-title">Carplus Autos | Venda seu carro</h2>
+        <p>Página para quem quer vender um carro em Curitiba, com explicação das etapas e pedido de avaliação pelo WhatsApp. O link mostra o projeto publicado, não uma comprovação de posição nas buscas.</p>
+        <a href="https://lp.carplusautos.com.br/" target="_blank" rel="noopener noreferrer">Conhecer a landing page da Carplus Autos</a>
+      </section>
       <section id="busca-organica" aria-labelledby="busca-organica-titulo">
         <h2 id="busca-organica-titulo">Resultados na busca orgânica do Google</h2>
         <p>Um resultado orgânico é um link não patrocinado exibido na pesquisa. Analise a consulta, a página que aparece e o contexto da captura, sem confundir o resultado com anúncio, Maps ou resposta de IA.</p>
