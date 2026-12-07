@@ -37,6 +37,46 @@ export default function Home() {
         title="Omar SEO | Consultoria em SEO e descoberta por IA"
         description="Consultoria de Omar Skafi em SEO técnico, conteúdo, Google Maps e descoberta por IA. Diagnóstico, prioridades e acompanhamento em Curitiba e remotamente."
         canonical="/"
+        schema={[
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: [
+              {
+                "@type": "Question",
+                name: "É possível garantir uma indicação por IA?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: "Não. A escolha das fontes depende de cada plataforma, consulta e contexto. O trabalho melhora a base técnica e editorial; não controla a resposta de um assistente.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "Preciso de um arquivo especial para aparecer?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: "O Google informa que não exige arquivos de IA nem marcação especial para seus recursos de busca com IA. Uma página precisa estar indexada e elegível para exibição com snippet.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "O que levar para a primeira conversa?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: "O endereço do site, seus principais serviços, regiões atendidas e o problema que deseja resolver. Dados de Search Console e métricas existentes ajudam quando estiverem disponíveis.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "Em quanto tempo o SEO traz resultado?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: "Não há prazo único. Histórico, concorrência, qualidade do site e velocidade de implementação influenciam a evolução. O diagnóstico permite definir marcos de trabalho e acompanhamento.",
+                },
+              },
+            ],
+          },
+        ]}
       />
       <section className="editorial-hero wrap">
         <div className="hero-copy">
@@ -299,3 +339,4 @@ export default function Home() {
     </div>
   );
 }
+

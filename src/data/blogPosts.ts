@@ -16,6 +16,7 @@ export interface BlogPostMeta {
   dateModified: string;
   author: string;
   faq: BlogFaq[];
+  cover?: string;
 }
 
 export const blogPosts: BlogPostMeta[] = [
@@ -163,6 +164,46 @@ export const blogPosts: BlogPostMeta[] = [
       { question: "Preciso de site se já tenho Instagram?", answer: "Sim. O Instagram não ranqueia bem no Google para buscas de serviço e você não controla o alcance. O site é o ativo que alimenta o Google, o Bing e as IAs com informações oficiais sobre o negócio." },
       { question: "Dá para começar um negócio online sem dinheiro?", answer: "É possível começar com custo baixo: o Perfil da Empresa no Google, o Search Console, o Bing Webmaster Tools e as redes sociais são gratuitos. O domínio tem custo anual baixo. O site profissional é o principal investimento." },
       { question: "Quanto tempo leva para um negócio novo aparecer no Google?", answer: "O Perfil da Empresa pode aparecer no Maps logo após a verificação. O site costuma ser indexado em dias ou semanas após o envio do sitemap. Boas posições para buscas competitivas levam alguns meses." }
+    ]
+  },
+  {
+    slug: "seo-no-brasil-2026-google-ias",
+    title: "SEO no Brasil em 2026: como aparecer no Google e nas IAs em todo o país",
+    description: "SEO no Brasil em 2026: Google, Bing, AI Overview, ChatGPT e Gemini. O que mudou, o que continua valendo e o plano em 5 passos para aparecer em todo o país.",
+    category: "Estratégia",
+    readTime: 9,
+    keywords: ["SEO no Brasil", "SEO 2026", "aparecer no Google", "SEO para IA", "consultor SEO Brasil"],
+    tldr: "Fazer SEO no Brasil em 2026 é trabalhar em três frentes ao mesmo tempo: os resultados orgânicos do Google e do Bing, os resumos gerados por IA dentro dos buscadores, como o Google AI Overview, e as respostas de assistentes como ChatGPT, Gemini, Perplexity e Copilot. A base não mudou — site técnico, conteúdo útil e empresa identificável — mas a exigência sobre ela aumentou.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    author: "Omar Skafi",
+    cover: "/covers/seo-no-brasil-2026.svg",
+    faq: [
+      { question: "O que mudou no SEO no Brasil em 2026?", answer: "O trabalho passou a ter três frentes ao mesmo tempo: resultados orgânicos do Google e do Bing, resumos de IA como o Google AI Overview e respostas de assistentes como ChatGPT, Gemini e Copilot. A base — site técnico, conteúdo útil e empresa identificável — continua a mesma." },
+      { question: "SEO local e SEO nacional são o mesmo trabalho?", answer: "Não. O SEO local foca no Perfil da Empresa no Google, avaliações e páginas por bairro e cidade. O SEO nacional precisa de guias por tema, comparativos e páginas de serviço sem amarra geográfica. O site precisa separar as duas intenções." },
+      { question: "Preciso estar no Bing para aparecer nas IAs?", answer: "O índice do Bing alimenta o Microsoft Copilot e é uma das fontes de busca usadas por outros assistentes. Cadastrar o site no Bing Webmaster Tools e ativar o IndexNow é uma das ações de GEO com melhor custo-benefício." },
+      { question: "O llms.txt é obrigatório?", answer: "Não. O Google informa que não exige arquivos de IA nem marcação especial para seus recursos de busca com IA. O llms.txt é um resumo oficial da empresa em formato fácil de consumir pelos modelos de linguagem." },
+      { question: "Quanto tempo leva para o SEO dar resultado?", answer: "Não há prazo único. Histórico do domínio, concorrência, qualidade do site e velocidade de implementação influenciam a evolução. O diagnóstico permite definir marcos de trabalho e acompanhamento, sem prometer posição." }
+    ]
+  },
+  {
+    slug: "como-escolher-consultor-seo-brasil",
+    title: "Como escolher um consultor de SEO no Brasil: o que verificar antes de contratar",
+    description: "Como escolher um consultor de SEO no Brasil: cases com prova, transparência, método, GEO e AIO, contrato e os sinais de alerta antes de assinar.",
+    category: "Guia",
+    readTime: 8,
+    keywords: ["como escolher consultor SEO", "contratar consultor SEO", "consultor SEO Brasil", "consultoria SEO"],
+    tldr: "Antes de contratar um consultor de SEO, verifique cases com prova verificável, transparência sobre método e relatórios, conhecimento técnico de verdade, trabalho de GEO e AIO além do SEO tradicional, e contrato com escopo, valores e prazo por escrito. Quem garante primeiro lugar no Google está vendendo o que não pode entregar.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    author: "Omar Skafi",
+    cover: "/covers/como-escolher-consultor-seo-brasil.svg",
+    faq: [
+      { question: "O que devo verificar antes de contratar um consultor de SEO?", answer: "Cases com prova verificável, transparência sobre método e relatórios, conhecimento técnico, trabalho de GEO e AIO além do SEO tradicional, e contrato com escopo, valores e prazo por escrito." },
+      { question: "Um consultor de SEO pode garantir o primeiro lugar no Google?", answer: "Não. Nenhum profissional sério garante posição, porque o ranqueamento depende do algoritmo, da concorrência e do histórico do site. O que um consultor garante é a execução das boas práticas e a transparência nos resultados." },
+      { question: "Qual a diferença entre consultor de SEO e agência de SEO?", answer: "O consultor diagnostica, prioriza e orienta; a agência executa; um profissional completo faz os dois. Peça por escrito o que está incluído, o que não está e quem executa cada parte." },
+      { question: "Quanto custa contratar um consultor de SEO no Brasil?", answer: "Os valores variam muito conforme o tamanho do site, a concorrência e o escopo. Desconfie de preço fixo sem diagnóstico prévio e de quem não explica o que está incluído no valor." },
+      { question: "SEO e Google Ads são a mesma coisa?", answer: "Não. SEO é trabalho orgânico para aparecer nos resultados sem pagar por clique. Google Ads é mídia paga. Comprar anúncio não melhora o ranking orgânico — são mecanismos distintos." }
     ]
   }
 ];

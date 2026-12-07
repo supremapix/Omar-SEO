@@ -102,6 +102,9 @@ export default function BlogPostPage({ slug: propSlug, content }: BlogPostPagePr
     },
     articleSection: post.category,
     keywords: post.keywords.join(', '),
+    ...(post.cover
+      ? { image: `https://www.omarseo.digital${post.cover}` }
+      : {}),
   };
 
   const faqSchema = {
@@ -123,6 +126,12 @@ export default function BlogPostPage({ slug: propSlug, content }: BlogPostPagePr
         title={`${post.title} | Omar SEO`}
         description={post.description}
         canonical={`/blog/${post.slug}`}
+        ogImage={
+          post.cover
+            ? `https://www.omarseo.digital${post.cover}`
+            : undefined
+        }
+        ogType="article"
         breadcrumbs={breadcrumbs}
         schema={[blogPostingSchema, faqSchema]}
       />
@@ -168,6 +177,22 @@ export default function BlogPostPage({ slug: propSlug, content }: BlogPostPagePr
           </span>
         </div>
       </header>
+
+      {/* Capa do artigo (foto real com telefone, marca e endereço no rodapé) */}
+      {post.cover && (
+        <figure className="overflow-hidden rounded-3xl border border-slate-800 shadow-md">
+          <img
+            src={post.cover}
+            alt={post.title}
+            width={1200}
+            height={900}
+            className="w-full h-auto block"
+          />
+          <figcaption className="px-4 py-2 text-[11px] text-slate-500 bg-[#0f1118]">
+            Imagem ilustrativa.
+          </figcaption>
+        </figure>
+      )}
 
       {/* TL;DR Highlighted Box (Resposta rápida) */}
       <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-cyan-950/85 via-slate-950 to-blue-950/85 border border-cyan-500/50 shadow-[0_0_35px_rgba(34,211,238,0.15)] space-y-3">

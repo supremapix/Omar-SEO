@@ -9,7 +9,14 @@ export function SupremaCredit() {
         target="_blank"
         rel="noopener noreferrer"
       >
-        Suprema Sites Express ↗
+        <img
+          src="https://img.supremamidia.com/suprema-img.png"
+          alt="Suprema Sites Express"
+          width={120}
+          height={34}
+          loading="lazy"
+          style={{ display: "inline-block", verticalAlign: "middle" }}
+        />
       </a>
     </p>
   );

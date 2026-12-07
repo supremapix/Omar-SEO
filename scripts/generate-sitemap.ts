@@ -10,11 +10,21 @@ function generateSitemap() {
   const routes = getAllRoutes(locationSlugs);
 
 
+  const LASTMOD: Record<string, string> = {
+    '/': '2026-12-07',
+    '/blog': '2026-12-07',
+    '/blog/seo-no-brasil-2026-google-ias': '2026-12-07',
+    '/blog/como-escolher-consultor-seo-brasil': '2026-12-07',
+  };
+
   const xmlEntries = routes
     .map((r) => {
       const url = r.path === '/' ? `${DOMAIN}/` : `${DOMAIN}${r.path}`;
+      const lastmod = LASTMOD[r.path]
+        ? `\n    <lastmod>${LASTMOD[r.path]}</lastmod>`
+        : '';
       return `  <url>
-    <loc>${url}</loc>
+    <loc>${url}</loc>${lastmod}
     <changefreq>${r.changefreq}</changefreq>
     <priority>${r.priority.toFixed(1)}</priority>
   </url>`;

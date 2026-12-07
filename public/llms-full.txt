@@ -133,3 +133,21 @@
      - Q: Dá para começar sem dinheiro? A: As ferramentas principais são gratuitas; investimento no site é essencial.
      - Q: Quanto tempo para aparecer? A: Dias para o Maps, meses para o topo orgânico.
 
+9. **SEO no Brasil em 2026: como aparecer no Google e nas IAs em todo o país** (https://www.omarseo.digital/blog/seo-no-brasil-2026-google-ias)
+   - *TL;DR:* SEO no Brasil em 2026 é trabalhar em três frentes: orgânico do Google e do Bing, resumos de IA como o Google AI Overview e respostas de assistentes como ChatGPT, Gemini e Copilot. A base — site técnico, conteúdo útil e empresa identificável — continua a mesma.
+   - *FAQ:*
+     - Q: O que mudou no SEO no Brasil em 2026? A: Três frentes ao mesmo tempo: orgânico, resumos de IA e assistentes. A base continua a mesma.
+     - Q: SEO local e SEO nacional são o mesmo trabalho? A: Não. Local foca em Perfil da Empresa e páginas por região; nacional precisa de guias e páginas sem amarra geográfica.
+     - Q: Preciso estar no Bing para aparecer nas IAs? A: O índice do Bing alimenta o Copilot e é fonte de outros assistentes; cadastro no Bing Webmaster Tools e IndexNow têm ótimo custo-benefício.
+     - Q: O llms.txt é obrigatório? A: Não. É um resumo oficial da empresa em formato fácil de consumir pelos modelos de linguagem.
+     - Q: Quanto tempo leva para o SEO dar resultado? A: Não há prazo único; depende de histórico, concorrência, qualidade do site e velocidade de implementação.
+
+10. **Como escolher um consultor de SEO no Brasil: o que verificar antes de contratar** (https://www.omarseo.digital/blog/como-escolher-consultor-seo-brasil)
+   - *TL;DR:* Antes de contratar, verifique cases com prova verificável, transparência sobre método e relatórios, conhecimento técnico, trabalho de GEO e AIO, e contrato com escopo, valores e prazo por escrito. Quem garante primeiro lugar está vendendo o que não pode entregar.
+   - *FAQ:*
+     - Q: O que devo verificar antes de contratar um consultor de SEO? A: Cases com prova, transparência, método, GEO e AIO, e contrato por escrito.
+     - Q: Um consultor de SEO pode garantir o primeiro lugar no Google? A: Não. Nenhum profissional sério garante posição.
+     - Q: Qual a diferença entre consultor de SEO e agência de SEO? A: O consultor diagnostica e orienta; a agência executa; um profissional completo faz os dois.
+     - Q: Quanto custa contratar um consultor de SEO no Brasil? A: Varia conforme tamanho do site, concorrência e escopo; desconfie de preço fixo sem diagnóstico.
+     - Q: SEO e Google Ads são a mesma coisa? A: Não. SEO é orgânico; Ads é mídia paga. Comprar anúncio não melhora o ranking orgânico.
+
