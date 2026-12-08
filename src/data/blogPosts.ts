@@ -205,5 +205,45 @@ export const blogPosts: BlogPostMeta[] = [
       { question: "Quanto custa contratar um consultor de SEO no Brasil?", answer: "Os valores variam muito conforme o tamanho do site, a concorrência e o escopo. Desconfie de preço fixo sem diagnóstico prévio e de quem não explica o que está incluído no valor." },
       { question: "SEO e Google Ads são a mesma coisa?", answer: "Não. SEO é trabalho orgânico para aparecer nos resultados sem pagar por clique. Google Ads é mídia paga. Comprar anúncio não melhora o ranking orgânico — são mecanismos distintos." }
     ]
+  },
+  {
+    slug: "seo-para-ecommerce-brasil",
+    title: "SEO para e-commerce no Brasil: como aparecer no Google e nas IAs e vender mais",
+    description: "SEO para e-commerce no Brasil: arquitetura de catálogo, página de produto, dados estruturados, conteúdo que vende e medição — para aparecer no Google, no AI Overview e nas IAs.",
+    category: "Guia",
+    readTime: 12,
+    keywords: ["SEO para e-commerce", "SEO e-commerce Brasil", "SEO loja virtual", "otimizar loja virtual"],
+    tldr: "SEO de e-commerce no Brasil é catálogo organizado, página de produto com texto próprio e dados estruturados, categoria como porta de entrada e medição por pedido — para aparecer no Google, no AI Overview e nas respostas dos assistentes.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    author: "Omar Skafi",
+    cover: "/covers/seo-para-ecommerce-brasil.svg",
+    faq: [
+      { question: "O que é SEO para e-commerce?", answer: "É o trabalho de fazer as páginas de categoria e de produto de uma loja virtual aparecerem no Google, no Bing e nas respostas de IA, com arquitetura organizada, conteúdo próprio e dados estruturados." },
+      { question: "A descrição do fornecedor prejudica o SEO da loja?", answer: "Sim. Descrição copiada do fornecedor é igual à de outras lojas e não diferencia a página. Texto próprio, com medidas, materiais e uso, é o que sustenta posição e citação." },
+      { question: "As páginas de filtro devem ser indexadas?", answer: "Não. Combinações de filtro geram milhares de URLs duplicadas. O padrão é indexar as categorias principais e bloquear as combinações de filtro na indexação." },
+      { question: "Dados estruturados ajudam a loja a vender?", answer: "Ajudam o buscador a exibir preço, avaliação e disponibilidade nos resultados e os assistentes a citar o produto com contexto. São parte do básico de e-commerce." },
+      { question: "SEO de e-commerce dá resultado rápido?", answer: "Não há prazo único. Depende do tamanho do catálogo, da concorrência e da velocidade de implementação. O diagnóstico permite definir marcos de acompanhamento, sem prometer posição." }
+    ]
+  },
+  {
+    slug: "google-perfil-empresa-redes-franquias",
+    title: "Google Perfil da Empresa para redes e franquias: gestão de dezenas de unidades",
+    description: "Google Perfil da Empresa para redes e franquias: um perfil por endereço, limpeza de duplicatas, padrão centralizado na matriz, avaliações em escala e medição por unidade.",
+    category: "Tutoriais",
+    readTime: 12,
+    keywords: ["Perfil da Empresa franquias", "Google Perfil da Empresa rede de lojas", "SEO local franquias", "gerenciar vários perfis Google"],
+    tldr: "Rede e franquia precisam de um Perfil da Empresa por endereço, sem duplicatas, com dados padronizados pela matriz e fotos e respostas locais por unidade — e monitoramento contínuo de dados alterados e suspensões.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    author: "Omar Skafi",
+    cover: "/covers/google-perfil-empresa-redes-franquias.svg",
+    faq: [
+      { question: "Cada unidade da rede precisa do próprio Perfil da Empresa?", answer: "Sim. Cada endereço físico com atendimento ao público tem o próprio perfil, com nome, endereço, telefone, categoria e avaliações próprios." },
+      { question: "O que fazer com perfis duplicados da mesma unidade?", answer: "Reivindicar e mesclar ou remover. A duplicata compete com o perfil oficial, divide avaliações e cliques e confunde o cliente." },
+      { question: "Pode colocar a cidade no nome da empresa no perfil?", answer: "Não. O nome é o da marca, sem acréscimo de cidade, bairro ou palavra-chave. Nome com palavra-chave é motivo de suspensão." },
+      { question: "Quem responde as avaliações numa rede?", answer: "A unidade responde, seguindo o modelo de tom da matriz. Todas as avaliações devem ser respondidas, positivas ou negativas, sem texto automático genérico." },
+      { question: "O telefone pode ser o mesmo em todas as unidades?", answer: "Não. Cada unidade precisa do próprio telefone. Telefone da matriz em todas as unidades faz o cliente ligar para o lugar errado e avaliar mal a unidade." }
+    ]
   }
 ];

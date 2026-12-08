@@ -151,3 +151,21 @@
      - Q: Quanto custa contratar um consultor de SEO no Brasil? A: Varia conforme tamanho do site, concorrência e escopo; desconfie de preço fixo sem diagnóstico.
      - Q: SEO e Google Ads são a mesma coisa? A: Não. SEO é orgânico; Ads é mídia paga. Comprar anúncio não melhora o ranking orgânico.
 
+11. **SEO para e-commerce no Brasil: como aparecer no Google e nas IAs e vender mais** (https://www.omarseo.digital/blog/seo-para-ecommerce-brasil)
+   - *TL;DR:* SEO de e-commerce no Brasil é catálogo organizado, página de produto com texto próprio e dados estruturados, categoria como porta de entrada e medição por pedido.
+   - *FAQ:*
+     - Q: O que é SEO para e-commerce? A: Fazer as páginas de categoria e de produto aparecerem no Google, no Bing e nas respostas de IA.
+     - Q: A descrição do fornecedor prejudica o SEO da loja? A: Sim. Texto copiado não diferencia a página; texto próprio sustenta posição e citação.
+     - Q: As páginas de filtro devem ser indexadas? A: Não. O padrão é indexar as categorias principais e bloquear as combinações de filtro.
+     - Q: Dados estruturados ajudam a loja a vender? A: Ajudam o buscador a exibir preço, avaliação e disponibilidade e os assistentes a citar o produto com contexto.
+     - Q: SEO de e-commerce dá resultado rápido? A: Não há prazo único; depende do catálogo, da concorrência e da velocidade de implementação.
+
+12. **Google Perfil da Empresa para redes e franquias: gestão de dezenas de unidades** (https://www.omarseo.digital/blog/google-perfil-empresa-redes-franquias)
+   - *TL;DR:* Rede e franquia precisam de um Perfil da Empresa por endereço, sem duplicatas, com dados padronizados pela matriz e fotos e respostas locais por unidade.
+   - *FAQ:*
+     - Q: Cada unidade da rede precisa do próprio Perfil da Empresa? A: Sim. Cada endereço físico com atendimento ao público tem o próprio perfil.
+     - Q: O que fazer com perfis duplicados da mesma unidade? A: Reivindicar e mesclar ou remover; a duplicata divide avaliações e cliques.
+     - Q: Pode colocar a cidade no nome da empresa no perfil? A: Não. O nome é o da marca, sem cidade, bairro ou palavra-chave.
+     - Q: Quem responde as avaliações numa rede? A: A unidade, seguindo o modelo de tom da matriz; todas devem ser respondidas.
+     - Q: O telefone pode ser o mesmo em todas as unidades? A: Não. Cada unidade precisa do próprio telefone.
+
