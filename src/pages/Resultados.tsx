@@ -25,6 +25,12 @@ export default function Resultados() {
           usadas como comprovação.
         </p>
       </header>
+      <section id="jaj-decoracoes" aria-labelledby="jaj-decoracoes-titulo">
+        <p className="eyebrow">PROJETO PUBLICADO · SERVIÇOS EM CURITIBA</p>
+        <h2 id="jaj-decoracoes-titulo">J A J Decorações</h2>
+        <p>Site de drywall, gesso e acabamentos em Curitiba, com galeria de referências, guias de serviços e orçamento pelo WhatsApp. A publicação não comprova posição nas buscas.</p>
+        <a href="https://jajdecoracoes.com.br/" target="_blank" rel="noopener noreferrer">Visitar o site da J A J Decorações</a>
+      </section>
       <section id="familia-flix" aria-labelledby="familia-flix-titulo">
         <p className="eyebrow">PROJETO PUBLICADO</p>
         <h2 id="familia-flix-titulo">Família Flix</h2>
