@@ -245,5 +245,45 @@ export const blogPosts: BlogPostMeta[] = [
       { question: "Quem responde as avaliações numa rede?", answer: "A unidade responde, seguindo o modelo de tom da matriz. Todas as avaliações devem ser respondidas, positivas ou negativas, sem texto automático genérico." },
       { question: "O telefone pode ser o mesmo em todas as unidades?", answer: "Não. Cada unidade precisa do próprio telefone. Telefone da matriz em todas as unidades faz o cliente ligar para o lugar errado e avaliar mal a unidade." }
     ]
+  }  ,
+  {
+    slug: "seo-para-clinicas-saude-brasil",
+    title: "SEO para clínicas e profissionais de saúde no Brasil: Google, Maps e IAs",
+    description: "SEO para clínicas e profissionais de saúde no Brasil: E-E-A-T, Perfil da Empresa no Google, páginas de serviço, conteúdo educativo e dados estruturados, sem promessa de posição.",
+    category: "Guia",
+    readTime: 11,
+    keywords: ["SEO para clínicas", "SEO para médicos", "marketing para clínicas", "SEO saúde Brasil"],
+    tldr: "SEO para clínicas no Brasil é E-E-A-T de verdade, Perfil da Empresa completo, páginas de serviço que respondem a dúvida do paciente e conteúdo educativo com autoria — para aparecer no Google, no Maps e nas respostas das IAs.",
+    datePublished: "2026-12-09",
+    dateModified: "2026-12-09",
+    author: "Omar Skafi",
+    cover: "/covers/seo-para-clinicas-saude-brasil.svg",
+    faq: [
+      { question: "O que é SEO para clínicas?", answer: "É o trabalho de fazer a clínica ser encontrada no Google, no Google Maps e nas respostas de IA, com Perfil da Empresa completo, páginas de serviço claras, conteúdo educativo com autoria e base técnica correta." },
+      { question: "Por que saúde exige mais cuidado no SEO?", answer: "Porque é tema sensível (YMYL): o Google exige mais prova de experiência, autoria identificável e informação responsável. Promessa de cura ou resultado prejudica a confiança e pode gerar problema profissional." },
+      { question: "O Perfil da Empresa é importante para clínica?", answer: "É onde a maioria das buscas locais se decide. Categoria correta, serviços cadastrados, fotos reais, avaliações respondidas e horários atualizados definem a presença no Maps." },
+      { question: "Posso comprar avaliações para a clínica?", answer: "Não. Avaliação comprada viola as regras do Google e o padrão artificial é detectável. O caminho é pedir avaliação a paciente satisfeito e responder a todas." },
+      { question: "SEO para clínica dá resultado rápido?", answer: "Não há prazo único. Depende da concorrência local, do histórico do site e da velocidade de implementação. O diagnóstico define marcos de acompanhamento, sem prometer posição." }
+    ]
+  },
+  {
+    slug: "link-building-autoridade-brasil",
+    title: "Link building e autoridade no Brasil: menções que o Google e as IAs respeitam",
+    description: "Link building no Brasil sem compra de links: presença local consistente, conteúdo citável, Digital PR, parcerias reais e link interno para construir autoridade no Google e nas IAs.",
+    category: "Estratégia",
+    readTime: 11,
+    keywords: ["link building Brasil", "autoridade SEO", "Digital PR", "conquistar backlinks"],
+    tldr: "Autoridade se constrói com menções legítimas: presença local consistente, conteúdo que merece citação, Digital PR, parcerias reais e link interno bem feito — sem compra de links e sem promessa de posição.",
+    datePublished: "2026-12-09",
+    dateModified: "2026-12-09",
+    author: "Omar Skafi",
+    cover: "/covers/link-building-autoridade-brasil.svg",
+    faq: [
+      { question: "O que é link building?", answer: "É o trabalho de conquistar menções e links de outros sites relevantes para o seu, sinalizando ao buscador que o conteúdo é útil e a empresa é confiável." },
+      { question: "Comprar links funciona?", answer: "Link comprado para manipular ranking viola as diretrizes do Google. Quando detectado, é desconsiderado e, em casos graves, gera ação manual. O caminho seguro é menção legítima." },
+      { question: "Quantidade de links é o que importa?", answer: "Não. Relevância vale mais que volume: um link de portal do segmento ou veículo da cidade pesa mais que dezenas de links sem relação com o negócio." },
+      { question: "Menção sem link ajuda?", answer: "Ajuda. Citação da marca com nome, endereço e telefone consistentes confirma a entidade para o buscador e para os assistentes de IA." },
+      { question: "Link building ajuda a aparecer nas IAs?", answer: "Sim. Assistentes recomendam empresas a partir do que encontram e confirmam na web. Cada menção consistente é uma confirmação a mais da entidade." }
+    ]
   }
 ];

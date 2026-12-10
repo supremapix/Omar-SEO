@@ -27,6 +27,19 @@ export default function CommercialIntentPage() {
             description: data.subtitle,
             provider: { "@id": "https://www.omarseo.digital/#localbusiness" },
           },
+          ...(data.faqs && data.faqs.length > 0
+            ? [
+                {
+                  "@context": "https://schema.org",
+                  "@type": "FAQPage",
+                  mainEntity: data.faqs.map((f) => ({
+                    "@type": "Question",
+                    name: f.question,
+                    acceptedAnswer: { "@type": "Answer", text: f.answer },
+                  })),
+                },
+              ]
+            : []),
         ]}
       />
       <header className="reader-header">

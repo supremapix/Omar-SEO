@@ -169,3 +169,20 @@
      - Q: Quem responde as avaliações numa rede? A: A unidade, seguindo o modelo de tom da matriz; todas devem ser respondidas.
      - Q: O telefone pode ser o mesmo em todas as unidades? A: Não. Cada unidade precisa do próprio telefone.
 
+13. **SEO para clínicas e profissionais de saúde no Brasil: Google, Maps e IAs** (https://www.omarseo.digital/blog/seo-para-clinicas-saude-brasil)
+   - *TL;DR:* SEO para clínicas é E-E-A-T de verdade, Perfil da Empresa completo, páginas de serviço claras e conteúdo educativo com autoria.
+   - *FAQ:*
+     - Q: O que é SEO para clínicas? A: Ser encontrado no Google, no Maps e nas IAs com perfil completo, páginas claras e base técnica correta.
+     - Q: Por que saúde exige mais cuidado? A: Tema sensível (YMYL) exige autoria, experiência comprovável e informação responsável, sem promessa de cura.
+     - Q: O Perfil da Empresa é importante? A: É onde a busca local se decide: categoria, serviços, fotos reais, avaliações e horários.
+     - Q: Posso comprar avaliações? A: Não. Viola as regras do Google; peça a pacientes satisfeitos e responda a todas.
+     - Q: Dá resultado rápido? A: Não há prazo único; depende de concorrência, histórico e implementação.
+
+14. **Link building e autoridade no Brasil: menções que o Google e as IAs respeitam** (https://www.omarseo.digital/blog/link-building-autoridade-brasil)
+   - *TL;DR:* Autoridade se constrói com menções legítimas: presença local, conteúdo citável, Digital PR, parcerias reais e link interno.
+   - *FAQ:*
+     - Q: O que é link building? A: Conquistar menções e links de sites relevantes que sinalizam utilidade e confiança.
+     - Q: Comprar links funciona? A: Viola as diretrizes do Google; pode ser desconsiderado e gerar ação manual.
+     - Q: Quantidade importa? A: Relevância vale mais que volume.
+     - Q: Menção sem link ajuda? A: Sim, confirma a entidade com dados consistentes.
+     - Q: Ajuda nas IAs? A: Sim, cada menção consistente confirma a empresa para os assistentes.
