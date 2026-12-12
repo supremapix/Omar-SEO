@@ -25,6 +25,18 @@ export default function Resultados() {
           usadas como comprovação.
         </p>
       </header>
+      <section id="euroinox" aria-labelledby="euroinox-titulo">
+        <p className="eyebrow">PROJETO PUBLICADO · EQUIPAMENTOS PROFISSIONAIS</p>
+        <h2 id="euroinox-titulo">Euroinox | Cozinhas profissionais em aço inox</h2>
+        <p>Site com catálogo de equipamentos em aço inox para cozinhas industriais e profissionais e acesso ao pedido de orçamento. Este é um projeto publicado, não uma comprovação de posição nas buscas.</p>
+        <a href="https://euroinox.digital/" target="_blank" rel="noopener noreferrer">Visitar o site da Euroinox</a>
+      </section>
+      <section id="academia-impacto" aria-labelledby="academia-impacto-titulo">
+        <p className="eyebrow">PROJETO PUBLICADO · ACADEMIA EM CURITIBA</p>
+        <h2 id="academia-impacto-titulo">Academia Impacto | Musculação no Sítio Cercado</h2>
+        <p>Site da academia no Sítio Cercado, em Curitiba, com informações sobre musculação e acesso aos canais de atendimento. A publicação não comprova posição nas buscas.</p>
+        <a href="https://academiaimpacto.shop/" target="_blank" rel="noopener noreferrer">Visitar o site da Academia Impacto</a>
+      </section>
       <section id="jaj-decoracoes" aria-labelledby="jaj-decoracoes-titulo">
         <p className="eyebrow">PROJETO PUBLICADO · SERVIÇOS EM CURITIBA</p>
         <h2 id="jaj-decoracoes-titulo">J A J Decorações</h2>
