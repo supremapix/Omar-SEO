@@ -12,13 +12,15 @@ function generateSitemap() {
 
   const LASTMOD: Record<string, string> = {
     '/': '2026-12-07',
-    '/blog': '2026-12-09',
+    '/blog': '2026-12-11',
     '/blog/seo-no-brasil-2026-google-ias': '2026-12-07',
     '/blog/como-escolher-consultor-seo-brasil': '2026-12-07',
     '/blog/seo-para-ecommerce-brasil': '2026-12-07',
     '/blog/google-perfil-empresa-redes-franquias': '2026-12-07',
     '/blog/seo-para-clinicas-saude-brasil': '2026-12-09',
     '/blog/link-building-autoridade-brasil': '2026-12-09',
+    '/blog/seo-para-advogados-brasil': '2026-12-11',
+    '/blog/seo-para-restaurantes-brasil': '2026-12-11',
   };
 
   const xmlEntries = routes

@@ -285,5 +285,45 @@ export const blogPosts: BlogPostMeta[] = [
       { question: "Menção sem link ajuda?", answer: "Ajuda. Citação da marca com nome, endereço e telefone consistentes confirma a entidade para o buscador e para os assistentes de IA." },
       { question: "Link building ajuda a aparecer nas IAs?", answer: "Sim. Assistentes recomendam empresas a partir do que encontram e confirmam na web. Cada menção consistente é uma confirmação a mais da entidade." }
     ]
+  },
+  {
+    slug: "seo-para-advogados-brasil",
+    title: "SEO para advogados no Brasil: Google, Maps e IAs dentro da ética da OAB",
+    description: "SEO para advogados e escritórios no Brasil: marketing jurídico informativo, E-E-A-T com autoria e OAB, páginas por área, Perfil da Empresa e conteúdo que as IAs citam.",
+    category: "Guia",
+    readTime: 11,
+    keywords: ["SEO para advogados", "marketing jurídico", "SEO para escritório de advocacia", "advogado no Google"],
+    tldr: "SEO para advogados é conteúdo informativo com autoria comprovável, páginas por área de atuação e Perfil da Empresa impecável — visibilidade no Google, no Maps e nas IAs dentro das regras da OAB, sem promessa de resultado.",
+    datePublished: "2026-12-11",
+    dateModified: "2026-12-11",
+    author: "Omar Skafi",
+    cover: "/covers/seo-para-advogados-brasil.svg",
+    faq: [
+      { question: "Advogado pode fazer SEO e marketing?", answer: "Pode, no formato informativo permitido pelo Código de Ética e pelo Provimento 205/2021 da OAB: conteúdo que explica direitos e procedimentos, com sobriedade, sem promessa de resultado e sem mercantilização." },
+      { question: "O que é E-E-A-T para escritório de advocacia?", answer: "É a prova de experiência e autoria que o Google exige em tema jurídico: página de cada advogado com OAB e formação, artigos assinados e datados e dados do escritório consistentes em todas as fontes." },
+      { question: "Vale a pena uma página por área de atuação?", answer: "Sim. Cada área responde a uma busca própria e é a página que o Google e os assistentes de IA citam quando alguém procura aquela especialidade na cidade." },
+      { question: "Posso comprar avaliações para o escritório?", answer: "Não. Avaliação comprada viola as regras do Google e a sobriedade da advocacia. Peça a clientes satisfeitos e responda a todas sem expor o caso, que é sigiloso." },
+      { question: "SEO para advogado dá resultado rápido?", answer: "Não há prazo único. Depende da concorrência local, do histórico do site e da velocidade de implementação, sem promessa de posição." }
+    ]
+  },
+  {
+    slug: "seo-para-restaurantes-brasil",
+    title: "SEO para restaurantes no Brasil: Google, Maps e IAs na hora da fome",
+    description: "SEO para restaurantes no Brasil: Perfil da Empresa completo, avaliações respondidas, cardápio em texto, site rápido e presença local para aparecer no Google, no Maps e nas IAs.",
+    category: "Guia",
+    readTime: 11,
+    keywords: ["SEO para restaurantes", "restaurante no Google Maps", "marketing para restaurantes", "restaurante perto de mim"],
+    tldr: "SEO para restaurantes é Perfil da Empresa impecável com fotos reais, avaliações vivas, cardápio em texto e site rápido — para ser a escolha no Google, no Maps e na recomendação das IAs na hora da fome.",
+    datePublished: "2026-12-11",
+    dateModified: "2026-12-11",
+    author: "Omar Skafi",
+    cover: "/covers/seo-para-restaurantes-brasil.svg",
+    faq: [
+      { question: "O que é SEO para restaurantes?", answer: "É o trabalho de fazer a casa ser encontrada e escolhida nas buscas locais: Perfil da Empresa completo, avaliações respondidas, cardápio legível, site rápido e menções locais verdadeiras." },
+      { question: "O Perfil da Empresa é mais importante que o site?", answer: "Para a busca local, o perfil decide a maioria das escolhas. O site captura quem procura pelo nome, por reserva ou por ocasião, e é a casa que não paga comissão de aplicativo." },
+      { question: "Posso comprar avaliações para o restaurante?", answer: "Não. Avaliação comprada ou incentivada viola as regras do Google e o padrão artificial é detectável. Peça a clientes satisfeitos e responda a todas." },
+      { question: "Cardápio em PDF ou imagem prejudica o SEO?", answer: "Prejudica a leitura pelo buscador e pelas IAs. Cardápio em texto no site e atualizado no perfil é o que permite exibir pratos e responder à busca certa." },
+      { question: "SEO para restaurante dá resultado rápido?", answer: "Não há prazo único. Perfil completo e avaliações vivas respondem primeiro; conteúdo local e autoridade são trabalho contínuo, sem promessa de posição." }
+    ]
   }
 ];

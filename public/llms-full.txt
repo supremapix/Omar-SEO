@@ -186,3 +186,21 @@
      - Q: Quantidade importa? A: Relevância vale mais que volume.
      - Q: Menção sem link ajuda? A: Sim, confirma a entidade com dados consistentes.
      - Q: Ajuda nas IAs? A: Sim, cada menção consistente confirma a empresa para os assistentes.
+
+15. **SEO para advogados no Brasil: Google, Maps e IAs dentro da ética da OAB** (https://www.omarseo.digital/blog/seo-para-advogados-brasil)
+   - *TL;DR:* Conteúdo informativo com autoria comprovável, páginas por área e Perfil da Empresa impecável, dentro das regras da OAB e sem promessa de resultado.
+   - *FAQ:*
+     - Q: Advogado pode fazer SEO? A: Pode, no formato informativo do Provimento 205/2021, sem mercantilização nem promessa de resultado.
+     - Q: O que é E-E-A-T jurídico? A: Página de cada advogado com OAB, artigos assinados e datados e dados consistentes.
+     - Q: Uma página por área vale a pena? A: Sim, cada área responde a uma busca própria.
+     - Q: Posso comprar avaliações? A: Não, viola o Google e a sobriedade da advocacia.
+     - Q: Dá resultado rápido? A: Não há prazo único; sem promessa de posição.
+
+16. **SEO para restaurantes no Brasil: Google, Maps e IAs na hora da fome** (https://www.omarseo.digital/blog/seo-para-restaurantes-brasil)
+   - *TL;DR:* Perfil da Empresa impecável com fotos reais, avaliações vivas, cardápio em texto e site rápido para ser a escolha local.
+   - *FAQ:*
+     - Q: O que é SEO para restaurantes? A: Ser encontrado e escolhido nas buscas locais, no Maps e nas IAs.
+     - Q: Perfil ou site, qual importa mais? A: O perfil decide a busca local; o site captura nome, reserva e ocasião sem comissão.
+     - Q: Posso comprar avaliações? A: Não, viola as regras do Google.
+     - Q: Cardápio em PDF prejudica? A: Sim, buscador e IAs leem melhor cardápio em texto.
+     - Q: Dá resultado rápido? A: Não há prazo único; perfil e avaliações respondem primeiro.
