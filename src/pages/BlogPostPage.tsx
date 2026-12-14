@@ -127,9 +127,9 @@ export default function BlogPostPage({ slug: propSlug, content }: BlogPostPagePr
         description={post.description}
         canonical={`/blog/${post.slug}`}
         ogImage={
-          post.cover
+          post.cover && !post.cover.endsWith('.svg')
             ? `https://www.omarseo.digital${post.cover}`
-            : undefined
+            : 'https://www.omarseo.digital/og-default.jpg'
         }
         ogType="article"
         breadcrumbs={breadcrumbs}
