@@ -140,7 +140,7 @@ export default function BlogPostPage({ slug: propSlug, content }: BlogPostPagePr
       <div className="flex items-center justify-between border-b border-slate-800 pb-4">
         <Link
           to="/blog"
-          className="inline-flex items-center gap-2 text-xs font-bold text-cyan-400 hover:text-cyan-300 transition-colors bg-cyan-950/60 border border-cyan-800/60 px-3.5 py-1.5 rounded-full"
+          className="solid-link"
         >
           <ArrowLeft size={14} />
           <span>Voltar para o Blog</span>
@@ -168,7 +168,7 @@ export default function BlogPostPage({ slug: propSlug, content }: BlogPostPagePr
           <span className="text-slate-600">•</span>
           <span className="flex items-center gap-1.5 text-slate-300">
             <Calendar size={14} className="text-blue-400" />
-            <span>Publicado em {post.datePublished}</span>
+            <span>{`Publicado em ${post.datePublished.split('-').reverse().join('/')}`}</span>
           </span>
           <span className="text-slate-600">•</span>
           <span className="flex items-center gap-1.5 text-slate-300">
@@ -221,7 +221,7 @@ export default function BlogPostPage({ slug: propSlug, content }: BlogPostPagePr
                     href={`#${slugId}`}
                     className="text-slate-300 hover:text-cyan-300 transition-colors flex items-center gap-1.5 truncate"
                   >
-                    <span className="text-cyan-500 font-mono">0{idx + 1}.</span>
+                    <span className="text-cyan-500 font-mono whitespace-nowrap shrink-0">{String(idx + 1).padStart(2, '0')}.</span>
                     <span className="truncate">{heading}</span>
                   </a>
                 </li>
@@ -344,7 +344,7 @@ export default function BlogPostPage({ slug: propSlug, content }: BlogPostPagePr
           href="https://wa.me/5541992721004?text=Olá%20Omar,%20li%20o%20artigo%20e%20gostaria%20de%20solicitar%20um%20diagnóstico%20SEO/GEO%20gratuito."
           target="_blank"
           rel="noopener noreferrer"
-          className="px-6 py-3.5 rounded-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs inline-flex items-center gap-2 shrink-0 transition-all shadow-[0_0_20px_rgba(16,185,129,0.4)]"
+          className="solid-link shrink-0"
         >
           <MessageCircle size={16} />
           <span>Falar no WhatsApp (Diagnóstico Gratuito)</span>
