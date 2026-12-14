@@ -9,9 +9,12 @@ const sizes: [string, number][] = [
   ["favicon-16x16.png", 16],
   ["favicon-32x32.png", 32],
   ["favicon-48x48.png", 48],
+  ["favicon-96x96.png", 96],
   ["apple-touch-icon.png", 180],
   ["android-chrome-192x192.png", 192],
   ["android-chrome-512x512.png", 512],
+  ["web-app-manifest-192x192.png", 192],
+  ["web-app-manifest-512x512.png", 512],
   ["mstile-150x150.png", 150],
 ];
 for (const [name, size] of sizes)
@@ -42,7 +45,7 @@ const manifest = {
   name: "Omar SEO",
   short_name: "Omar SEO",
   icons: [192, 512].map((size) => ({
-    src: `/android-chrome-${size}x${size}.png`,
+    src: `/web-app-manifest-${size}x${size}.png`,
     sizes: `${size}x${size}`,
     type: "image/png",
     purpose: "any",

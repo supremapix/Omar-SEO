@@ -204,3 +204,21 @@
      - Q: Posso comprar avaliações? A: Não, viola as regras do Google.
      - Q: Cardápio em PDF prejudica? A: Sim, buscador e IAs leem melhor cardápio em texto.
      - Q: Dá resultado rápido? A: Não há prazo único; perfil e avaliações respondem primeiro.
+
+17. **SEO para imobiliárias no Brasil: Google, Maps e IAs por bairro e tipo de imóvel** (https://www.omarseo.digital/blog/seo-para-imobiliarias-brasil)
+   - *TL;DR:* Arquitetura por bairro, tipo e finalidade, ficha de imóvel legível, Perfil da Empresa impecável e guias de bairro, sem depender só de portal.
+   - *FAQ:*
+     - Q: O que é SEO para imobiliárias? A: Ser encontrado nas buscas por imóvel, no Google, no Maps e nas IAs.
+     - Q: Uma página por bairro vale a pena? A: Sim, com conteúdo verdadeiro de cada bairro e imóveis reais.
+     - Q: Portal substitui o site? A: Não, o site próprio captura bairro e nome da empresa.
+     - Q: Imóvel vendido pode ficar no ar? A: Não, sai do ar ou é marcado como indisponível.
+     - Q: Dá resultado rápido? A: Não há prazo único; sem promessa de posição.
+
+18. **Auditoria de SEO técnico no Brasil: rastreamento, indexação, velocidade e dados estruturados** (https://www.omarseo.digital/blog/auditoria-seo-tecnico-brasil)
+   - *TL;DR:* Exame de rastreamento, indexação, renderização, velocidade, arquitetura e schema, com plano priorizado por impacto e sem garantia de posição.
+   - *FAQ:*
+     - Q: O que é auditoria de SEO técnico? A: Exame do que permite ou bloqueia o buscador, com correções priorizadas.
+     - Q: Por onde começa? A: Rastreamento e indexação: robots, sitemap, canonical e órfãs.
+     - Q: JavaScript prejudica? A: Pode, sem pré-renderização do conteúdo no HTML inicial.
+     - Q: Garante primeiro lugar? A: Não, nenhum profissional sério garante posição.
+     - Q: Com que frequência? A: Em cadência, acompanhando Search Console e Bing.

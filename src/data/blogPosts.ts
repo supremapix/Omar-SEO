@@ -325,5 +325,45 @@ export const blogPosts: BlogPostMeta[] = [
       { question: "Cardápio em PDF ou imagem prejudica o SEO?", answer: "Prejudica a leitura pelo buscador e pelas IAs. Cardápio em texto no site e atualizado no perfil é o que permite exibir pratos e responder à busca certa." },
       { question: "SEO para restaurante dá resultado rápido?", answer: "Não há prazo único. Perfil completo e avaliações vivas respondem primeiro; conteúdo local e autoridade são trabalho contínuo, sem promessa de posição." }
     ]
+  },
+  {
+    slug: "seo-para-imobiliarias-brasil",
+    title: "SEO para imobiliárias no Brasil: Google, Maps e IAs por bairro e tipo de imóvel",
+    description: "SEO para imobiliárias e corretores no Brasil: arquitetura por bairro, tipo e finalidade, ficha de imóvel legível, Perfil da Empresa, avaliações e guias de bairro que as IAs citam.",
+    category: "Guia",
+    readTime: 11,
+    keywords: ["SEO para imobiliárias", "imobiliária no Google", "marketing imobiliário", "imóveis no Google Maps"],
+    tldr: "SEO para imobiliárias é arquitetura por bairro, tipo e finalidade, ficha de imóvel legível por máquina, Perfil da Empresa impecável e guias de bairro — para ser encontrado no Google, no Maps e nas IAs sem depender só de portal.",
+    datePublished: "2026-12-13",
+    dateModified: "2026-12-13",
+    author: "Omar Skafi",
+    cover: "/covers/seo-para-imobiliarias-brasil.svg",
+    faq: [
+      { question: "O que é SEO para imobiliárias?", answer: "É o trabalho de fazer a imobiliária ser encontrada nas buscas por imóvel: páginas por bairro, tipo e finalidade, fichas legíveis, Perfil da Empresa completo e conteúdo de bairro que o Google e as IAs citam." },
+      { question: "Vale a pena uma página por bairro?", answer: "Sim, quando cada página é escrita para aquele bairro, com referências verdadeiras e imóveis reais. Copiar o mesmo texto trocando o nome do bairro não sustenta posição." },
+      { question: "Portal substitui o site da imobiliária?", answer: "Não. O portal traz exposição, mas o site próprio captura a busca por bairro e pelo nome da empresa e fica com o relacionamento, sem depender só de anúncio." },
+      { question: "Posso manter imóvel vendido no ar para captar clique?", answer: "Não deve. Imóvel indisponível deve sair do ar ou ser marcado como tal; página de imóvel que não existe frustra o cliente e derruba a confiança." },
+      { question: "SEO para imobiliária dá resultado rápido?", answer: "Não há prazo único. Depende da concorrência local, do estoque e da velocidade de implementação, sem promessa de posição." }
+    ]
+  },
+  {
+    slug: "auditoria-seo-tecnico-brasil",
+    title: "Auditoria de SEO técnico no Brasil: rastreamento, indexação, velocidade e dados estruturados",
+    description: "Auditoria de SEO técnico no Brasil: o que ela verifica em rastreamento, indexação, renderização, velocidade, arquitetura e Schema.org, em que ordem corrigir e o que ela não promete.",
+    category: "Guia",
+    readTime: 11,
+    keywords: ["auditoria de SEO", "SEO técnico", "auditoria SEO técnico", "indexação no Google"],
+    tldr: "Auditoria de SEO técnico examina rastreamento, indexação, renderização, velocidade, arquitetura e dados estruturados, e entrega um plano priorizado por impacto — sem garantia de posição nem prazo de resultado.",
+    datePublished: "2026-12-13",
+    dateModified: "2026-12-13",
+    author: "Omar Skafi",
+    cover: "/covers/auditoria-seo-tecnico-brasil.svg",
+    faq: [
+      { question: "O que é uma auditoria de SEO técnico?", answer: "É o exame do que permite ou bloqueia o buscador: rastreamento, indexação, renderização, velocidade, arquitetura, duplicação e dados estruturados, com plano de correção priorizado." },
+      { question: "Por onde a auditoria começa?", answer: "Por rastreamento e indexação: robots.txt, sitemap só com URLs canônicas e 200, canonical correto e páginas órfãs. Página que o Google não rastreia não aparece." },
+      { question: "Site em JavaScript prejudica o SEO?", answer: "Pode prejudicar quando o conteúdo só aparece depois da renderização. Pré-renderização garante título, texto, links e schema no HTML inicial, legível também pelas IAs." },
+      { question: "Auditoria garante primeiro lugar no Google?", answer: "Não. Nenhum profissional sério garante posição. A auditoria remove bloqueios e prioriza correções; a posição depende de concorrência e de todo o trabalho." },
+      { question: "Com que frequência auditar?", answer: "Em cadência, porque o site muda: página nova, atualização e mudança de estrutura podem reintroduzir erro. Search Console e Bing mostram a evolução entre exames." }
+    ]
   }
 ];
