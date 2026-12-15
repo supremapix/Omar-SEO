@@ -222,3 +222,21 @@
      - Q: JavaScript prejudica? A: Pode, sem pré-renderização do conteúdo no HTML inicial.
      - Q: Garante primeiro lugar? A: Não, nenhum profissional sério garante posição.
      - Q: Com que frequência? A: Em cadência, acompanhando Search Console e Bing.
+
+19. **SEO para dentistas no Brasil: Google, Maps e IAs por tratamento e bairro** (https://www.omarseo.digital/blog/seo-para-dentistas-brasil)
+   - *TL;DR:* Página por tratamento e por endereço, equipe identificada, Perfil da Empresa impecável e conteúdo dentro da ética odontológica, sem depender só de anúncio.
+   - *FAQ:*
+     - Q: O que é SEO para dentistas? A: Ser encontrado nas buscas por tratamento e lugar, no Google, no Maps e nas IAs.
+     - Q: Uma página por tratamento vale a pena? A: Sim, o paciente busca tratamento junto do bairro ou da cidade.
+     - Q: Preço e antes e depois no site? A: Publicidade odontológica é regulada; sem promessa de resultado nem preço-isca.
+     - Q: Comprar avaliações? A: Não, viola as regras do Google.
+     - Q: Dá resultado rápido? A: Não há prazo único; sem promessa de posição.
+
+20. **SEO local para prestadores de serviço no Brasil: Google, Maps e IAs por serviço e bairro** (https://www.omarseo.digital/blog/seo-local-prestadores-servico-brasil)
+   - *TL;DR:* Página por serviço e por região atendida, Perfil da Empresa impecável, telefone clicável e avaliações verdadeiras, sem depender só de anúncio.
+   - *FAQ:*
+     - Q: O que é SEO local para prestadores? A: Ser encontrado nas buscas por serviço e lugar, no Google, no Maps e nas IAs.
+     - Q: Uma página por bairro vale a pena? A: Sim, com conteúdo verdadeiro de cada bairro e área honesta.
+     - Q: Preciso de endereço físico? A: Cadastra-se a área de atendimento, sem inventar endereço.
+     - Q: Comprar avaliações ou links? A: Não, viola as diretrizes do Google.
+     - Q: Dá resultado rápido? A: Não há prazo único; perfil e avaliações respondem primeiro.

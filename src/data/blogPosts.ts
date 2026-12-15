@@ -365,5 +365,45 @@ export const blogPosts: BlogPostMeta[] = [
       { question: "Auditoria garante primeiro lugar no Google?", answer: "Não. Nenhum profissional sério garante posição. A auditoria remove bloqueios e prioriza correções; a posição depende de concorrência e de todo o trabalho." },
       { question: "Com que frequência auditar?", answer: "Em cadência, porque o site muda: página nova, atualização e mudança de estrutura podem reintroduzir erro. Search Console e Bing mostram a evolução entre exames." }
     ]
+  },
+  {
+    slug: "seo-para-dentistas-brasil",
+    title: "SEO para dentistas no Brasil: Google, Maps e IAs por tratamento e bairro",
+    description: "SEO para dentistas e clínicas odontológicas no Brasil: páginas por tratamento e endereço, ética odontológica, Perfil da Empresa, avaliações e guias que as IAs citam.",
+    category: "Guia",
+    readTime: 11,
+    keywords: ["SEO para dentistas", "dentista no Google", "marketing odontológico", "clínica odontológica no Google Maps"],
+    tldr: "SEO para dentistas é página por tratamento e por endereço, equipe identificada, Perfil da Empresa impecável e conteúdo dentro da ética odontológica — para ser encontrado no Google, no Maps e nas IAs sem depender só de anúncio.",
+    datePublished: "2026-12-14",
+    dateModified: "2026-12-14",
+    author: "Omar Skafi",
+    cover: "/covers/seo-para-dentistas-brasil.svg",
+    faq: [
+      { question: "O que é SEO para dentistas?", answer: "É o trabalho de fazer a clínica ser encontrada nas buscas por tratamento e lugar: páginas por tratamento e endereço, Perfil da Empresa completo e conteúdo informativo que o Google e as IAs citam." },
+      { question: "Vale a pena uma página por tratamento?", answer: "Sim, porque o paciente busca o tratamento junto do bairro ou da cidade. Cada página explica o processo e as dúvidas reais, sem prometer resultado." },
+      { question: "Posso anunciar preço e antes e depois no site?", answer: "A publicidade odontológica é regulada pelo Código de Ética Odontológica. Promessa de resultado, sensacionalismo e preço-isca expõem a clínica; conteúdo informativo posiciona sem esse risco." },
+      { question: "Posso comprar avaliações para o perfil?", answer: "Não. Comprar avaliação ou oferecer benefício em troca viola as regras do Google. Avaliações verdadeiras, respondidas uma a uma, sustentam a posição local." },
+      { question: "SEO para dentista dá resultado rápido?", answer: "Não há prazo único. Depende da concorrência local, dos tratamentos e da velocidade de implementação, sem promessa de posição." }
+    ]
+  },
+  {
+    slug: "seo-local-prestadores-servico-brasil",
+    title: "SEO local para prestadores de serviço no Brasil: Google, Maps e IAs por serviço e bairro",
+    description: "SEO local para encanadores, eletricistas, chaveiros e desentupidoras no Brasil: páginas por serviço e região, Perfil da Empresa, avaliações e telefone clicável.",
+    category: "Guia",
+    readTime: 11,
+    keywords: ["SEO local", "prestador de serviço no Google", "encanador no Google", "serviço perto de mim"],
+    tldr: "SEO local para prestadores de serviço é página por serviço e por região atendida, Perfil da Empresa impecável, telefone clicável e avaliações verdadeiras — para ser chamado no Google, no Maps e nas IAs sem depender só de anúncio.",
+    datePublished: "2026-12-14",
+    dateModified: "2026-12-14",
+    author: "Omar Skafi",
+    cover: "/covers/seo-local-prestadores-servico-brasil.svg",
+    faq: [
+      { question: "O que é SEO local para prestadores de serviço?", answer: "É o trabalho de ser encontrado nas buscas por serviço e lugar: páginas por serviço e região, Perfil da Empresa completo e avaliações verdadeiras no Google, no Maps e nas IAs." },
+      { question: "Vale a pena uma página por bairro?", answer: "Sim, quando cada página é escrita para aquele bairro, com referências verdadeiras e área de atendimento honesta. Copiar o mesmo texto trocando o nome do bairro não sustenta posição." },
+      { question: "Preciso ter endereço físico para aparecer no Maps?", answer: "Quem atende no endereço do cliente cadastra a área de atendimento no Perfil da Empresa, sem inventar endereço. Área declarada precisa ser a área realmente atendida." },
+      { question: "Posso comprar avaliações ou links?", answer: "Não. Viola as diretrizes do Google e o padrão artificial é detectável. Avaliação verdadeira de cliente atendido vale mais." },
+      { question: "SEO local dá resultado rápido?", answer: "Não há prazo único. Perfil e avaliações costumam responder primeiro; posição depende da concorrência local, sem promessa." }
+    ]
   }
 ];
