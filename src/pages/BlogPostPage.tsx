@@ -216,10 +216,10 @@ export default function BlogPostPage({ slug: propSlug, content }: BlogPostPagePr
             {headings.map((heading, idx) => {
               const slugId = heading.toLowerCase().replace(/[^\w]+/g, '-');
               return (
-                <li key={idx}>
+                <li key={idx} className="min-w-0">
                   <a
                     href={`#${slugId}`}
-                    className="text-slate-300 hover:text-cyan-300 transition-colors flex items-center gap-1.5 truncate"
+                    className="text-slate-300 hover:text-cyan-300 transition-colors flex items-start gap-1.5 min-w-0"
                   >
                     <span className="text-cyan-500 font-mono whitespace-nowrap shrink-0">{String(idx + 1).padStart(2, '0')}.</span>
                     <span className="truncate">{heading}</span>
