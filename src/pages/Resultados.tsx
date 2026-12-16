@@ -25,6 +25,12 @@ export default function Resultados() {
           usadas como comprovação.
         </p>
       </header>
+      <section id="tony-alves-fibra-colombo" aria-labelledby="tony-alves-fibra-colombo-titulo">
+        <p className="eyebrow">PROJETO PUBLICADO · INTERNET FIBRA EM COLOMBO</p>
+        <h2 id="tony-alves-fibra-colombo-titulo">Tony Alves | Internet fibra em Colombo</h2>
+        <p>A página comercial reúne as opções de internet residencial da Ateky e orienta moradores de São Gabriel e Colombo a confirmar a disponibilidade pelo WhatsApp com Tony Alves. O link mostra o site publicado, não uma posição comprovada nas buscas.</p>
+        <a href="https://tony.site1.digital/" target="_blank" rel="noopener noreferrer">Visitar a página comercial de Tony Alves</a>
+      </section>
       <section id="euroinox" aria-labelledby="euroinox-titulo">
         <p className="eyebrow">PROJETO PUBLICADO · EQUIPAMENTOS PROFISSIONAIS</p>
         <h2 id="euroinox-titulo">Euroinox | Cozinhas profissionais em aço inox</h2>
