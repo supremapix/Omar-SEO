@@ -25,6 +25,12 @@ export default function Resultados() {
           usadas como comprovação.
         </p>
       </header>
+      <section id="ps-pedrotti-pintura-curitiba" aria-labelledby="ps-pedrotti-pintura-curitiba-titulo">
+        <p className="eyebrow">PROJETO PUBLICADO · PINTURA PROFISSIONAL EM CURITIBA</p>
+        <h2 id="ps-pedrotti-pintura-curitiba-titulo">PS Pedrotti | Pintura Profissional em Curitiba</h2>
+        <p>Site criado pela Suprema Sites Express para apresentar serviços de pintura residencial, comercial e predial, reunir fotos dos trabalhos e facilitar o pedido de orçamento pelo WhatsApp. O link mostra o projeto publicado, não uma posição comprovada nas buscas.</p>
+        <a href="https://psp.site1.digital/" target="_blank" rel="noopener noreferrer">Visitar o site da PS Pedrotti</a>
+      </section>
       <section id="tony-alves-fibra-colombo" aria-labelledby="tony-alves-fibra-colombo-titulo">
         <p className="eyebrow">PROJETO PUBLICADO · INTERNET FIBRA EM COLOMBO</p>
         <h2 id="tony-alves-fibra-colombo-titulo">Tony Alves | Internet fibra em Colombo</h2>
