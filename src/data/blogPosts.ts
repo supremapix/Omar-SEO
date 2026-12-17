@@ -405,5 +405,45 @@ export const blogPosts: BlogPostMeta[] = [
       { question: "Posso comprar avaliações ou links?", answer: "Não. Viola as diretrizes do Google e o padrão artificial é detectável. Avaliação verdadeira de cliente atendido vale mais." },
       { question: "SEO local dá resultado rápido?", answer: "Não há prazo único. Perfil e avaliações costumam responder primeiro; posição depende da concorrência local, sem promessa." }
     ]
+  },
+  {
+    slug: "seo-para-contadores-brasil",
+    title: "SEO para contadores no Brasil: Google, Maps e IAs por serviço e bairro",
+    description: "SEO para contadores e escritórios de contabilidade no Brasil: páginas por serviço e perfil de cliente, ética contábil, Perfil da Empresa, avaliações e conteúdo fiscal educativo.",
+    category: "Guia",
+    readTime: 11,
+    keywords: ["SEO para contadores", "contador no Google", "contabilidade para MEI", "escritório de contabilidade no Google Maps"],
+    tldr: "SEO para contadores é página por serviço e por perfil de cliente, Perfil da Empresa impecável e conteúdo fiscal educativo dentro da ética contábil — para ser encontrado no Google, no Maps e nas IAs sem depender só de indicação.",
+    datePublished: "2026-12-16",
+    dateModified: "2026-12-16",
+    author: "Omar Skafi",
+    cover: "/covers/seo-para-contadores-brasil.svg",
+    faq: [
+      { question: "O que é SEO para contadores?", answer: "É o trabalho de fazer o escritório ser encontrado nas buscas por serviço e lugar: páginas por serviço e perfil de cliente, Perfil da Empresa completo e conteúdo educativo que o Google e as IAs citam." },
+      { question: "Vale a pena uma página para abertura de empresa e outra para MEI?", answer: "Sim, porque cada público busca com palavras diferentes e tem dúvidas diferentes. Cada página explica o serviço e o processo, sem transformar orientação geral em consultoria individual." },
+      { question: "Posso publicar alíquotas e prazos para atrair busca?", answer: "Conteúdo fiscal precisa ser educativo e verdadeiro: a legislação muda e cada caso depende do enquadramento. Publicar valor ou prazo inventado como regra universal expõe o escritório e o cliente." },
+      { question: "Posso comprar avaliações para o perfil?", answer: "Não. Comprar avaliação ou oferecer benefício em troca viola as regras do Google. Avaliações verdadeiras, respondidas uma a uma, sustentam a posição local." },
+      { question: "SEO para contador dá resultado rápido?", answer: "Não há prazo único. Depende da concorrência local, dos serviços e da velocidade de implementação, sem promessa de posição." }
+    ]
+  },
+  {
+    slug: "seo-para-pet-shops-veterinarias-brasil",
+    title: "SEO para pet shops e clínicas veterinárias no Brasil: Google, Maps e IAs por serviço e bairro",
+    description: "SEO para pet shops e clínicas veterinárias no Brasil: páginas por serviço e endereço, Perfil da Empresa, avaliações verdadeiras, fotos reais e guias de cuidado que as IAs citam.",
+    category: "Guia",
+    readTime: 11,
+    keywords: ["SEO para pet shop", "pet shop no Google", "clínica veterinária no Google Maps", "banho e tosa no Google"],
+    tldr: "SEO para pet shops e veterinárias é página por serviço e por endereço, equipe identificada, Perfil da Empresa impecável com fotos reais e avaliações verdadeiras — para ser encontrado no Google, no Maps e nas IAs sem depender só de anúncio.",
+    datePublished: "2026-12-16",
+    dateModified: "2026-12-16",
+    author: "Omar Skafi",
+    cover: "/covers/seo-para-pet-shops-veterinarias-brasil.svg",
+    faq: [
+      { question: "O que é SEO para pet shops e clínicas veterinárias?", answer: "É o trabalho de ser encontrado nas buscas por serviço e lugar: páginas por serviço e endereço, Perfil da Empresa completo e avaliações verdadeiras no Google, no Maps e nas IAs." },
+      { question: "Vale a pena uma página por serviço, como banho e tosa?", answer: "Sim, porque o tutor busca o serviço junto do bairro ou da cidade. Cada página explica o que o serviço inclui e como preparar o animal, sem prometer resultado clínico." },
+      { question: "Posso anunciar atendimento de urgência no site?", answer: "Só se a clínica realmente oferece esse atendimento, com equipe presente. Anunciar horário ou urgência que não se cumpre destrói a avaliação que sustenta a posição." },
+      { question: "Posso comprar avaliações ou links?", answer: "Não. Viola as diretrizes do Google e o padrão artificial é detectável. Avaliação verdadeira de tutor atendido vale mais." },
+      { question: "SEO para pet shop dá resultado rápido?", answer: "Não há prazo único. Perfil e avaliações costumam responder primeiro; posição depende da concorrência local, sem promessa." }
+    ]
   }
 ];

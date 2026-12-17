@@ -240,3 +240,21 @@
      - Q: Preciso de endereço físico? A: Cadastra-se a área de atendimento, sem inventar endereço.
      - Q: Comprar avaliações ou links? A: Não, viola as diretrizes do Google.
      - Q: Dá resultado rápido? A: Não há prazo único; perfil e avaliações respondem primeiro.
+
+21. **SEO para contadores no Brasil: Google, Maps e IAs por serviço e bairro** (https://www.omarseo.digital/blog/seo-para-contadores-brasil)
+   - *TL;DR:* Página por serviço e por perfil de cliente, Perfil da Empresa impecável e conteúdo fiscal educativo dentro da ética contábil, sem depender só de indicação.
+   - *FAQ:*
+     - Q: O que é SEO para contadores? A: Ser encontrado nas buscas por serviço e lugar, no Google, no Maps e nas IAs.
+     - Q: Página para abertura de empresa e MEI vale a pena? A: Sim, cada público busca com palavras e dúvidas diferentes.
+     - Q: Publicar alíquotas e prazos? A: Só conteúdo educativo e verdadeiro; nada inventado como regra universal.
+     - Q: Comprar avaliações? A: Não, viola as regras do Google.
+     - Q: Dá resultado rápido? A: Não há prazo único; sem promessa de posição.
+
+22. **SEO para pet shops e clínicas veterinárias no Brasil: Google, Maps e IAs por serviço e bairro** (https://www.omarseo.digital/blog/seo-para-pet-shops-veterinarias-brasil)
+   - *TL;DR:* Página por serviço e por endereço, equipe identificada, Perfil da Empresa impecável com fotos reais e avaliações verdadeiras, sem depender só de anúncio.
+   - *FAQ:*
+     - Q: O que é SEO para pet shops e veterinárias? A: Ser encontrado nas buscas por serviço e lugar, no Google, no Maps e nas IAs.
+     - Q: Uma página por serviço vale a pena? A: Sim, o tutor busca serviço junto do bairro ou da cidade.
+     - Q: Anunciar urgência no site? A: Só se a clínica realmente atende urgência, com equipe presente.
+     - Q: Comprar avaliações ou links? A: Não, viola as diretrizes do Google.
+     - Q: Dá resultado rápido? A: Não há prazo único; perfil e avaliações respondem primeiro.
