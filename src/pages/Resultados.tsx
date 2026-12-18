@@ -25,6 +25,12 @@ export default function Resultados() {
           usadas como comprovação.
         </p>
       </header>
+      <section id="bruno-pinturas" aria-labelledby="bruno-pinturas-titulo">
+        <p className="eyebrow">PROJETO PUBLICADO · PINTURA PROFISSIONAL</p>
+        <h2 id="bruno-pinturas-titulo">Bruno Pinturas | Pintura de alto padrão</h2>
+        <p>Site da Bruno Pinturas com páginas de pintura residencial, comercial e predial, galeria ilustrativa e orçamento pelo WhatsApp.</p>
+        <a href="https://bpinturas.site1.digital/" target="_blank" rel="noopener noreferrer">Visitar o site da Bruno Pinturas</a>
+      </section>
       <section id="ps-pedrotti-pintura-curitiba" aria-labelledby="ps-pedrotti-pintura-curitiba-titulo">
         <p className="eyebrow">PROJETO PUBLICADO · PINTURA PROFISSIONAL EM CURITIBA</p>
         <h2 id="ps-pedrotti-pintura-curitiba-titulo">PS Pedrotti | Pintura Profissional em Curitiba</h2>
