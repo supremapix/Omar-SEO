@@ -445,5 +445,45 @@ export const blogPosts: BlogPostMeta[] = [
       { question: "Posso comprar avaliações ou links?", answer: "Não. Viola as diretrizes do Google e o padrão artificial é detectável. Avaliação verdadeira de tutor atendido vale mais." },
       { question: "SEO para pet shop dá resultado rápido?", answer: "Não há prazo único. Perfil e avaliações costumam responder primeiro; posição depende da concorrência local, sem promessa." }
     ]
+  },
+  {
+    slug: "seo-para-academias-fitness-brasil",
+    title: "SEO para academias e estúdios fitness no Brasil: Google, Maps e IAs por modalidade e bairro",
+    description: "SEO para academias e estúdios fitness no Brasil: páginas por modalidade e unidade, Perfil da Empresa, avaliações verdadeiras, fotos reais e guias de treino que as IAs citam.",
+    category: "Guia",
+    readTime: 11,
+    keywords: ["SEO para academias", "academia no Google", "estúdio fitness no Google Maps", "academia perto de mim"],
+    tldr: "SEO para academias é página por modalidade e por unidade, equipe identificada, Perfil da Empresa impecável com fotos reais e avaliações verdadeiras — para ser encontrado no Google, no Maps e nas IAs sem depender só de anúncio.",
+    datePublished: "2026-12-18",
+    dateModified: "2026-12-18",
+    author: "Omar Skafi",
+    cover: "/covers/seo-para-academias-fitness-brasil.svg",
+    faq: [
+      { question: "O que é SEO para academias e estúdios fitness?", answer: "É o trabalho de ser encontrado nas buscas por modalidade e lugar: páginas por modalidade e unidade, Perfil da Empresa completo e avaliações verdadeiras no Google, no Maps e nas IAs." },
+      { question: "Vale a pena uma página por modalidade, como pilates ou musculação?", answer: "Sim, porque quem busca combina a modalidade com o bairro ou a cidade. Cada página explica como a aula funciona e para quem é indicada, sem prometer resultado físico em prazo certo." },
+      { question: "Posso anunciar no site um horário ou benefício que a unidade não cumpre sempre?", answer: "Não. Só anuncie o que a unidade realmente oferece. Prometer no Google o que a recepção desmente destrói a avaliação que sustenta a posição local." },
+      { question: "Posso comprar avaliações ou oferecer desconto em troca?", answer: "Não. Comprar avaliação ou oferecer benefício em troca viola as regras do Google. Avaliação verdadeira de aluno atendido, respondida uma a uma, vale mais." },
+      { question: "SEO para academia dá resultado rápido?", answer: "Não há prazo único. Perfil e avaliações costumam responder primeiro; posição depende da concorrência local, sem promessa." }
+    ]
+  },
+  {
+    slug: "seo-para-hoteis-pousadas-turismo-brasil",
+    title: "SEO para hotéis, pousadas e turismo no Brasil: Google, Maps e IAs por destino e perfil de viagem",
+    description: "SEO para hotéis, pousadas e turismo no Brasil: páginas por acomodação e perfil de viagem, reserva direta, Perfil da Empresa, avaliações verdadeiras e guias do destino que as IAs citam.",
+    category: "Guia",
+    readTime: 11,
+    keywords: ["SEO para hotéis", "pousada no Google", "hospedagem no Google Maps", "reserva direta hotel"],
+    tldr: "SEO para hotéis e pousadas é página por tipo de acomodação e perfil de viagem, fotos reais, Perfil da Empresa impecável e guias do destino — para disputar a reserva direta no Google, no Maps e nas IAs sem depender só das plataformas.",
+    datePublished: "2026-12-18",
+    dateModified: "2026-12-18",
+    author: "Omar Skafi",
+    cover: "/covers/seo-para-hoteis-pousadas-turismo-brasil.svg",
+    faq: [
+      { question: "O que é SEO para hotéis e pousadas?", answer: "É o trabalho de ser encontrado nas buscas por destino e perfil de viagem: páginas por acomodação e perfil, Perfil da Empresa completo, avaliações verdadeiras e guias do destino no Google, no Maps e nas IAs." },
+      { question: "Vale a pena investir no site próprio se as plataformas já trazem reserva?", answer: "Sim, porque o site próprio é o canal da reserva direta, sem comissão por diária e com relacionamento direto com o hóspede. Plataformas e site próprio convivem; depender só delas é o risco." },
+      { question: "Posso usar a foto do melhor quarto em todos os anúncios?", answer: "Não. Cada tipo de acomodação deve mostrar fotos reais dele. Foto que não corresponde ao quarto vendido é a reclamação mais comum do setor e destrói avaliação e posição." },
+      { question: "Posso comprar avaliações ou links?", answer: "Não. Viola as diretrizes do Google e o padrão artificial é detectável. Avaliação verdadeira de hóspede, respondida uma a uma, vale mais." },
+      { question: "SEO para hospedagem dá resultado rápido?", answer: "Não há prazo único, e o turismo é sazonal: compare períodos equivalentes. Sem promessa de posição ou de ocupação." }
+    ]
   }
 ];

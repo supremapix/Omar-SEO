@@ -258,3 +258,21 @@
      - Q: Anunciar urgência no site? A: Só se a clínica realmente atende urgência, com equipe presente.
      - Q: Comprar avaliações ou links? A: Não, viola as diretrizes do Google.
      - Q: Dá resultado rápido? A: Não há prazo único; perfil e avaliações respondem primeiro.
+
+23. **SEO para academias e estúdios fitness no Brasil: Google, Maps e IAs por modalidade e bairro** (https://www.omarseo.digital/blog/seo-para-academias-fitness-brasil)
+   - *TL;DR:* Página por modalidade e por unidade, equipe identificada, Perfil da Empresa impecável com fotos reais e avaliações verdadeiras, sem depender só de anúncio.
+   - *FAQ:*
+     - Q: O que é SEO para academias? A: Ser encontrado nas buscas por modalidade e lugar, no Google, no Maps e nas IAs.
+     - Q: Uma página por modalidade vale a pena? A: Sim, quem busca combina modalidade com bairro ou cidade.
+     - Q: Anunciar horário ou benefício que a unidade não cumpre? A: Não, só o que a unidade realmente oferece.
+     - Q: Comprar avaliações ou oferecer desconto em troca? A: Não, viola as regras do Google.
+     - Q: Dá resultado rápido? A: Não há prazo único; perfil e avaliações respondem primeiro.
+
+24. **SEO para hotéis, pousadas e turismo no Brasil: Google, Maps e IAs por destino e perfil de viagem** (https://www.omarseo.digital/blog/seo-para-hoteis-pousadas-turismo-brasil)
+   - *TL;DR:* Página por tipo de acomodação e perfil de viagem, fotos reais, Perfil da Empresa impecável e guias do destino, para disputar a reserva direta sem depender só das plataformas.
+   - *FAQ:*
+     - Q: O que é SEO para hotéis e pousadas? A: Ser encontrado nas buscas por destino e perfil de viagem, no Google, no Maps e nas IAs.
+     - Q: Site próprio vale a pena com as plataformas? A: Sim, é o canal da reserva direta, sem comissão por diária.
+     - Q: Foto do melhor quarto em todos os anúncios? A: Não, cada acomodação com fotos reais dela.
+     - Q: Comprar avaliações ou links? A: Não, viola as diretrizes do Google.
+     - Q: Dá resultado rápido? A: Não há prazo único; turismo é sazonal, compare períodos equivalentes.
