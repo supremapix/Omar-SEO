@@ -31,6 +31,12 @@ export default function Resultados() {
         <p>Site da Bruno Pinturas com páginas de pintura residencial, comercial e predial, galeria ilustrativa e orçamento pelo WhatsApp.</p>
         <a href="https://bpinturas.site1.digital/" target="_blank" rel="noopener noreferrer">Visitar o site da Bruno Pinturas</a>
       </section>
+      <section id="trivolt" aria-labelledby="trivolt-titulo">
+        <p className="eyebrow">PROJETO PUBLICADO · MOBILIDADE ELÉTRICA</p>
+        <h2 id="trivolt-titulo">Trivolt | Catálogo de mobilidade elétrica</h2>
+        <p>Vitrine de scooters e triciclo elétricos com fotos ampliáveis e filtros por categoria. O link mostra o projeto publicado, não uma posição comprovada nas buscas.</p>
+        <a href="https://trivolt.site1.digital/" target="_blank" rel="noopener noreferrer">Visitar o catálogo da Trivolt</a>
+      </section>
       <section id="ps-pedrotti-pintura-curitiba" aria-labelledby="ps-pedrotti-pintura-curitiba-titulo">
         <p className="eyebrow">PROJETO PUBLICADO · PINTURA PROFISSIONAL EM CURITIBA</p>
         <h2 id="ps-pedrotti-pintura-curitiba-titulo">PS Pedrotti | Pintura Profissional em Curitiba</h2>
