@@ -485,5 +485,45 @@ export const blogPosts: BlogPostMeta[] = [
       { question: "Posso comprar avaliações ou links?", answer: "Não. Viola as diretrizes do Google e o padrão artificial é detectável. Avaliação verdadeira de hóspede, respondida uma a uma, vale mais." },
       { question: "SEO para hospedagem dá resultado rápido?", answer: "Não há prazo único, e o turismo é sazonal: compare períodos equivalentes. Sem promessa de posição ou de ocupação." }
     ]
+  },
+  {
+    slug: "seo-para-arquitetos-brasil",
+    title: "SEO para arquitetos e escritórios de arquitetura no Brasil: Google, Maps e IAs por portfólio e cidade",
+    description: "SEO para arquitetos e escritórios de arquitetura no Brasil: portfólio legível por tipo de projeto, páginas por serviço e cidade, Perfil da Empresa, publicações do setor e avaliações verdadeiras.",
+    category: "Guia",
+    readTime: 11,
+    keywords: ["SEO para arquitetos", "escritório de arquitetura no Google", "arquiteto no Google Maps", "portfólio de arquitetura online"],
+    tldr: "SEO para arquitetos é portfólio organizado por tipo de projeto e cidade, página por serviço, Perfil da Empresa completo e publicações reais do setor — para ser encontrado no Google, no Maps e nas IAs por quem está escolhendo quem vai projetar.",
+    datePublished: "2026-12-20",
+    dateModified: "2026-12-20",
+    author: "Omar Skafi",
+    cover: "/covers/seo-para-arquitetos-brasil.svg",
+    faq: [
+      { question: "O que é SEO para arquitetos e escritórios de arquitetura?", answer: "É o trabalho de ser encontrado nas buscas por tipo de projeto e lugar: portfólio com texto por projeto, páginas por serviço e cidade, Perfil da Empresa completo e avaliações verdadeiras no Google, no Maps e nas IAs." },
+      { question: "Portfólio só com fotos posiciona no Google?", answer: "Não. Buscador e IA não leem intenção em foto sem contexto. Cada projeto precisa de texto próprio: tipo de projeto, cidade e bairro, programa, desafios e soluções, com fotos reais legendadas." },
+      { question: "Posso usar foto de projeto de outro escritório ou de banco de imagens como obra própria?", answer: "Não. Além de desonesto, destrói a confiança quando o cliente descobre. Só publique projeto real do escritório, com autorização do cliente quando necessário." },
+      { question: "Posso comprar avaliações ou links?", answer: "Não. Viola as diretrizes do Google e o padrão artificial é detectável. Avaliação verdadeira de cliente que construiu ou reformou, respondida uma a uma, vale mais." },
+      { question: "SEO para arquitetura dá resultado rápido?", answer: "Não há prazo único, e o ciclo de decisão do cliente é longo: quem fecha hoje pesquisou semanas atrás. Sem promessa de posição." }
+    ]
+  },
+  {
+    slug: "seo-para-saloes-de-beleza-barbearias-brasil",
+    title: "SEO para salões de beleza e barbearias no Brasil: Google, Maps e IAs por serviço e bairro",
+    description: "SEO para salões de beleza e barbearias no Brasil: páginas por serviço com fotos reais, agendamento visível, Perfil da Empresa completo e avaliações verdadeiras que as IAs citam.",
+    category: "Guia",
+    readTime: 11,
+    keywords: ["SEO para salões de beleza", "barbearia no Google", "salão no Google Maps", "beleza perto de mim"],
+    tldr: "SEO para salões e barbearias é página por serviço com fotos reais, agendamento fácil, Perfil da Empresa impecável e avaliações verdadeiras — para ser a escolha de quem busca corte, coloração ou barba no bairro, no Google, no Maps e nas IAs.",
+    datePublished: "2026-12-20",
+    dateModified: "2026-12-20",
+    author: "Omar Skafi",
+    cover: "/covers/seo-para-saloes-de-beleza-barbearias-brasil.svg",
+    faq: [
+      { question: "O que é SEO para salões de beleza e barbearias?", answer: "É o trabalho de ser encontrado nas buscas por serviço e bairro: páginas por serviço, Perfil da Empresa completo, fotos reais do trabalho e avaliações verdadeiras no Google, no Maps e nas IAs." },
+      { question: "Vale a pena uma página por serviço, como coloração ou barba?", answer: "Sim, porque a cliente busca o serviço junto do bairro. Cada página explica para quem o serviço é indicado, como é feito e como agendar, com fotos reais daquele serviço." },
+      { question: "Posso anunciar um serviço ou horário que a unidade não cumpre sempre?", answer: "Não. Só anuncie o que o salão realmente oferece. Prometer no Google o que a recepção desmente destrói a avaliação que sustenta a posição local." },
+      { question: "Posso comprar avaliações ou oferecer desconto em troca?", answer: "Não. Comprar avaliação ou oferecer benefício em troca viola as regras do Google. Avaliação verdadeira de cliente atendida, respondida uma a uma, vale mais." },
+      { question: "SEO para salão de beleza dá resultado rápido?", answer: "Não há prazo único. Perfil e avaliações costumam responder primeiro; posição depende da concorrência do bairro, sem promessa." }
+    ]
   }
 ];

@@ -276,3 +276,21 @@
      - Q: Foto do melhor quarto em todos os anúncios? A: Não, cada acomodação com fotos reais dela.
      - Q: Comprar avaliações ou links? A: Não, viola as diretrizes do Google.
      - Q: Dá resultado rápido? A: Não há prazo único; turismo é sazonal, compare períodos equivalentes.
+
+25. **SEO para arquitetos e escritórios de arquitetura no Brasil: Google, Maps e IAs por portfólio e cidade** (https://www.omarseo.digital/blog/seo-para-arquitetos-brasil)
+   - *TL;DR:* Portfólio organizado por tipo de projeto e cidade, página por serviço, Perfil da Empresa completo e publicações reais do setor, para ser encontrado por quem está escolhendo quem vai projetar.
+   - *FAQ:*
+     - Q: O que é SEO para arquitetos? A: Ser encontrado nas buscas por tipo de projeto e lugar, no Google, no Maps e nas IAs.
+     - Q: Portfólio só com fotos posiciona? A: Não, cada projeto precisa de texto próprio com tipo, cidade, programa e soluções.
+     - Q: Foto de projeto de outro escritório? A: Não, só projeto real do escritório.
+     - Q: Comprar avaliações ou links? A: Não, viola as diretrizes do Google.
+     - Q: Dá resultado rápido? A: Não há prazo único; o ciclo de decisão do cliente é longo.
+
+26. **SEO para salões de beleza e barbearias no Brasil: Google, Maps e IAs por serviço e bairro** (https://www.omarseo.digital/blog/seo-para-saloes-de-beleza-barbearias-brasil)
+   - *TL;DR:* Página por serviço com fotos reais, agendamento fácil, Perfil da Empresa impecável e avaliações verdadeiras, para ser a escolha de quem busca beleza no bairro.
+   - *FAQ:*
+     - Q: O que é SEO para salões e barbearias? A: Ser encontrado nas buscas por serviço e bairro, no Google, no Maps e nas IAs.
+     - Q: Uma página por serviço vale a pena? A: Sim, a cliente busca o serviço junto do bairro.
+     - Q: Anunciar serviço ou horário que não cumpre? A: Não, só o que o salão realmente oferece.
+     - Q: Comprar avaliações ou oferecer desconto em troca? A: Não, viola as regras do Google.
+     - Q: Dá resultado rápido? A: Não há prazo único; perfil e avaliações respondem primeiro.
