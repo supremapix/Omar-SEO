@@ -294,3 +294,21 @@
      - Q: Anunciar serviço ou horário que não cumpre? A: Não, só o que o salão realmente oferece.
      - Q: Comprar avaliações ou oferecer desconto em troca? A: Não, viola as regras do Google.
      - Q: Dá resultado rápido? A: Não há prazo único; perfil e avaliações respondem primeiro.
+
+27. **SEO para escolas e cursos no Brasil: Google, Maps e IAs por etapa, curso e bairro** (https://www.omarseo.digital/blog/seo-para-escolas-cursos-brasil)
+   - *TL;DR:* Página por etapa de ensino e por curso com fotos reais, contato sem fricção, Perfil da Empresa impecável e avaliações verdadeiras, para ser a escolha de quem pesquisa matrícula no bairro.
+   - *FAQ:*
+     - Q: O que é SEO para escolas e cursos? A: Ser encontrado nas buscas por etapa, curso e bairro, no Google, no Maps e nas IAs.
+     - Q: Uma página por etapa ou curso vale a pena? A: Sim, a família busca a etapa ou o curso junto do bairro.
+     - Q: Anunciar etapa ou curso que não oferece? A: Não, só o que a escola realmente oferece.
+     - Q: Comprar avaliações ou oferecer benefício em troca? A: Não, viola as regras do Google.
+     - Q: Dá resultado rápido? A: Não há prazo único; o ciclo de decisão é demorado e sazonal.
+
+28. **SEO para oficinas mecânicas no Brasil: Google, Maps e IAs por serviço e bairro** (https://www.omarseo.digital/blog/seo-para-oficinas-mecanicas-brasil)
+   - *TL;DR:* Página por serviço com fotos reais, contato fácil, Perfil da Empresa impecável e avaliações verdadeiras, para ser a escolha de quem busca conserto e revisão no bairro.
+   - *FAQ:*
+     - Q: O que é SEO para oficinas mecânicas? A: Ser encontrado nas buscas por serviço e bairro, no Google, no Maps e nas IAs.
+     - Q: Uma página por serviço vale a pena? A: Sim, o cliente busca o serviço junto do bairro, muitas vezes com urgência.
+     - Q: Anunciar serviço ou especialidade que não cumpre? A: Não, só o que a oficina realmente faz.
+     - Q: Comprar avaliações ou oferecer desconto em troca? A: Não, viola as regras do Google.
+     - Q: Dá resultado rápido? A: Não há prazo único; perfil e avaliações respondem primeiro.

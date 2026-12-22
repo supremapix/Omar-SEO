@@ -12,7 +12,7 @@ function generateSitemap() {
 
   const LASTMOD: Record<string, string> = {
     '/': '2026-12-07',
-    '/blog': '2026-12-20',
+    '/blog': '2026-12-21',
     '/blog/seo-no-brasil-2026-google-ias': '2026-12-07',
     '/blog/como-escolher-consultor-seo-brasil': '2026-12-07',
     '/blog/seo-para-ecommerce-brasil': '2026-12-07',
@@ -31,6 +31,8 @@ function generateSitemap() {
     '/blog/seo-para-hoteis-pousadas-turismo-brasil': '2026-12-18',
     '/blog/seo-para-arquitetos-brasil': '2026-12-20',
     '/blog/seo-para-saloes-de-beleza-barbearias-brasil': '2026-12-20',
+    '/blog/seo-para-escolas-cursos-brasil': '2026-12-21',
+    '/blog/seo-para-oficinas-mecanicas-brasil': '2026-12-21',
   };
 
   const xmlEntries = routes

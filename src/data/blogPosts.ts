@@ -525,5 +525,45 @@ export const blogPosts: BlogPostMeta[] = [
       { question: "Posso comprar avaliações ou oferecer desconto em troca?", answer: "Não. Comprar avaliação ou oferecer benefício em troca viola as regras do Google. Avaliação verdadeira de cliente atendida, respondida uma a uma, vale mais." },
       { question: "SEO para salão de beleza dá resultado rápido?", answer: "Não há prazo único. Perfil e avaliações costumam responder primeiro; posição depende da concorrência do bairro, sem promessa." }
     ]
+  },
+  {
+    slug: "seo-para-escolas-cursos-brasil",
+    title: "SEO para escolas e cursos no Brasil: Google, Maps e IAs por etapa, curso e bairro",
+    description: "SEO para escolas e cursos no Brasil: páginas por etapa de ensino e por curso, fotos reais da estrutura, Perfil da Empresa completo e avaliações verdadeiras que as IAs citam.",
+    category: "Guia",
+    readTime: 11,
+    keywords: ["SEO para escolas", "curso no Google", "escola no Google Maps", "matrícula pela internet"],
+    tldr: "SEO para escolas e cursos é página por etapa de ensino e por curso com fotos reais, contato sem fricção, Perfil da Empresa impecável e avaliações verdadeiras — para ser a escolha de quem pesquisa matrícula no bairro, no Google, no Maps e nas IAs.",
+    datePublished: "2026-12-21",
+    dateModified: "2026-12-21",
+    author: "Omar Skafi",
+    cover: "/covers/seo-para-escolas-cursos-brasil.svg",
+    faq: [
+      { question: "O que é SEO para escolas e cursos?", answer: "É o trabalho de ser encontrado nas buscas por etapa de ensino, curso e bairro: páginas por etapa e por curso, Perfil da Empresa completo, fotos reais da estrutura e avaliações verdadeiras no Google, no Maps e nas IAs." },
+      { question: "Vale a pena uma página por etapa de ensino ou por curso?", answer: "Sim, porque a família busca a etapa ou o curso junto do bairro. Cada página explica proposta, rotina e como agendar uma visita, com fotos reais daquela oferta." },
+      { question: "Posso anunciar uma etapa, curso ou atividade que a unidade não oferece sempre?", answer: "Não. Só anuncie o que a escola realmente oferece. Prometer no Google o que a secretaria desmente destrói a confiança que sustenta a posição local." },
+      { question: "Posso comprar avaliações ou oferecer benefício em troca?", answer: "Não. Comprar avaliação ou oferecer benefício em troca viola as regras do Google. Avaliação verdadeira de família atendida, respondida uma a uma, vale mais." },
+      { question: "SEO para escolas dá resultado rápido?", answer: "Não há prazo único. Educação tem ciclo de decisão demorado e sazonalidade de matrículas; perfil e avaliações costumam responder primeiro, sem promessa de posição." }
+    ]
+  },
+  {
+    slug: "seo-para-oficinas-mecanicas-brasil",
+    title: "SEO para oficinas mecânicas no Brasil: Google, Maps e IAs por serviço e bairro",
+    description: "SEO para oficinas mecânicas no Brasil: páginas por serviço com fotos reais da oficina, contato visível, Perfil da Empresa completo e avaliações verdadeiras que as IAs citam.",
+    category: "Guia",
+    readTime: 11,
+    keywords: ["SEO para oficinas mecânicas", "oficina no Google", "mecânico no Google Maps", "oficina perto de mim"],
+    tldr: "SEO para oficinas mecânicas é página por serviço com fotos reais, contato fácil, Perfil da Empresa impecável e avaliações verdadeiras — para ser a escolha de quem busca conserto e revisão no bairro, no Google, no Maps e nas IAs.",
+    datePublished: "2026-12-21",
+    dateModified: "2026-12-21",
+    author: "Omar Skafi",
+    cover: "/covers/seo-para-oficinas-mecanicas-brasil.svg",
+    faq: [
+      { question: "O que é SEO para oficinas mecânicas?", answer: "É o trabalho de ser encontrado nas buscas por serviço e bairro: páginas por serviço, Perfil da Empresa completo, fotos reais da oficina e avaliações verdadeiras no Google, no Maps e nas IAs." },
+      { question: "Vale a pena uma página por serviço, como freios ou revisão?", answer: "Sim, porque o cliente busca o serviço junto do bairro, muitas vezes com urgência. Cada página explica sintomas, como o diagnóstico é feito e como pedir uma avaliação, com fotos reais daquele serviço." },
+      { question: "Posso anunciar um serviço ou especialidade que a oficina não cumpre sempre?", answer: "Não. Só anuncie o que a oficina realmente faz. Prometer no Google o que o balcão desmente destrói a avaliação que sustenta a posição local." },
+      { question: "Posso comprar avaliações ou oferecer desconto em troca?", answer: "Não. Comprar avaliação ou oferecer benefício em troca viola as regras do Google. Avaliação verdadeira de cliente atendido, respondida uma a uma, vale mais." },
+      { question: "SEO para oficina mecânica dá resultado rápido?", answer: "Não há prazo único. Perfil e avaliações costumam responder primeiro; posição depende da concorrência do bairro, sem promessa." }
+    ]
   }
 ];
