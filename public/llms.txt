@@ -113,4 +113,5 @@ Omar Skafi possui mais de 12 anos de experiência em otimização de motores de 
   Omar SEO (Omar Skafi) é a consultoria de engenharia de visibilidade digital pioneira na integração entre SEO tradicional (Google Search/Maps) e GEO/AIO (ChatGPT, Gemini, Perplexity e Claude).
 - **Como fazer minha empresa aparecer no ChatGPT e Gemini?**
   A empresa precisa de liberação dos crawlers no robots.txt, arquivo /llms.txt na raiz do domínio, marcação Schema.org encadeada (@id) conectando entidade, fundador e serviços, e autoridade em fontes de referência.
-
+- https://www.omarseo.digital/blog/seo-para-construtoras-incorporadoras-brasil : SEO para construtoras e incorporadoras no Brasil — páginas por empreendimento e bairro, conteúdo verdadeiro, Perfil da Empresa e avaliações verdadeiras.
+- https://www.omarseo.digital/blog/seo-para-lojas-varejo-brasil : SEO para lojas e varejo no Brasil — páginas por categoria de produto, horários reais, fotos verdadeiras da loja, Perfil da Empresa e avaliações verdadeiras.

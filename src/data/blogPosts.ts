@@ -565,5 +565,45 @@ export const blogPosts: BlogPostMeta[] = [
       { question: "Posso comprar avaliações ou oferecer desconto em troca?", answer: "Não. Comprar avaliação ou oferecer benefício em troca viola as regras do Google. Avaliação verdadeira de cliente atendido, respondida uma a uma, vale mais." },
       { question: "SEO para oficina mecânica dá resultado rápido?", answer: "Não há prazo único. Perfil e avaliações costumam responder primeiro; posição depende da concorrência do bairro, sem promessa." }
     ]
+  },
+  {
+    slug: "seo-para-construtoras-incorporadoras-brasil",
+    title: "SEO para construtoras e incorporadoras no Brasil: Google, Maps e IAs por empreendimento e bairro",
+    description: "SEO para construtoras e incorporadoras no Brasil: páginas por empreendimento e bairro, conteúdo verdadeiro, Perfil da Empresa completo e avaliações verdadeiras que as IAs citam.",
+    category: "Guia",
+    readTime: 11,
+    keywords: ["SEO para construtoras", "incorporadora no Google", "empreendimento no Google Maps", "lançamento imobiliário no Google"],
+    tldr: "SEO para construtoras e incorporadoras é página por empreendimento e por bairro com conteúdo verdadeiro, Perfil da Empresa impecável e avaliações verdadeiras — para ser encontrado por quem está escolhendo onde morar, no Google, no Maps e nas IAs.",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    author: "Omar Skafi",
+    cover: "/covers/seo-para-construtoras-incorporadoras-brasil.svg",
+    faq: [
+      { question: "O que é SEO para construtoras e incorporadoras?", answer: "É o trabalho de ser encontrado nas buscas por bairro, tipo de imóvel e empreendimento: páginas próprias por lançamento, Perfil da Empresa completo, fotos e renders reais do projeto e avaliações verdadeiras no Google, no Maps e nas IAs." },
+      { question: "Vale a pena uma página por empreendimento?", answer: "Sim, porque o comprador pesquisa o bairro e o tipo de imóvel junto, durante semanas. Cada página explica localização, tipologias, estágio da obra e como visitar o decorado, com conteúdo próprio daquele projeto." },
+      { question: "Posso anunciar tipologia, prazo ou diferencial que o projeto não tem?", answer: "Não. Só anuncie o que o empreendimento realmente entrega. Prometer no Google o que o stand desmente destrói a reputação que sustenta a posição." },
+      { question: "Posso comprar avaliações ou oferecer benefício em troca?", answer: "Não. Comprar avaliação ou oferecer benefício em troca viola as regras do Google. Avaliação verdadeira de cliente que comprou, respondida uma a uma, vale mais." },
+      { question: "SEO para construtora dá resultado rápido?", answer: "Não há prazo único. Imóvel tem ciclo de decisão longo; perfil e avaliações costumam responder primeiro, sem promessa de posição." }
+    ]
+  },
+  {
+    slug: "seo-para-lojas-varejo-brasil",
+    title: "SEO para lojas e varejo no Brasil: Google, Maps e IAs por produto e bairro",
+    description: "SEO para lojas e varejo no Brasil: páginas por categoria de produto, horários reais, fotos verdadeiras da loja, Perfil da Empresa completo e avaliações que as IAs citam.",
+    category: "Guia",
+    readTime: 11,
+    keywords: ["SEO para lojas", "varejo no Google", "loja no Google Maps", "loja perto de mim"],
+    tldr: "SEO para lojas e varejo é página por categoria de produto com fotos reais, horários sempre atualizados, Perfil da Empresa impecável e avaliações verdadeiras — para ser a escolha de quem busca comprar no bairro, no Google, no Maps e nas IAs.",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    author: "Omar Skafi",
+    cover: "/covers/seo-para-lojas-varejo-brasil.svg",
+    faq: [
+      { question: "O que é SEO para lojas e varejo?", answer: "É o trabalho de ser encontrado nas buscas por produto e bairro: páginas por categoria, Perfil da Empresa completo, horários reais, fotos verdadeiras da loja e avaliações verdadeiras no Google, no Maps e nas IAs." },
+      { question: "Vale a pena uma página por categoria de produto?", answer: "Sim, porque o cliente busca o produto junto do bairro, muitas vezes para resolver no mesmo dia. Cada página explica o que a loja realmente vende, para quem e como comprar ou consultar disponibilidade." },
+      { question: "Posso anunciar produto, marca ou horário que a loja não cumpre sempre?", answer: "Não. Só anuncie o que a loja realmente vende e os horários que realmente pratica. Prometer no Google o que o balcão desmente destrói a avaliação que sustenta a posição local." },
+      { question: "Posso comprar avaliações ou oferecer desconto em troca?", answer: "Não. Comprar avaliação ou oferecer benefício em troca viola as regras do Google. Avaliação verdadeira de cliente atendido, respondida uma a uma, vale mais." },
+      { question: "SEO para loja dá resultado rápido?", answer: "Não há prazo único. Perfil, horários e avaliações costumam responder primeiro; posição depende da concorrência do bairro, sem promessa." }
+    ]
   }
 ];

@@ -312,3 +312,21 @@
      - Q: Anunciar serviço ou especialidade que não cumpre? A: Não, só o que a oficina realmente faz.
      - Q: Comprar avaliações ou oferecer desconto em troca? A: Não, viola as regras do Google.
      - Q: Dá resultado rápido? A: Não há prazo único; perfil e avaliações respondem primeiro.
+
+29. **SEO para construtoras e incorporadoras no Brasil: Google, Maps e IAs por empreendimento e bairro** (https://www.omarseo.digital/blog/seo-para-construtoras-incorporadoras-brasil)
+   - *TL;DR:* Página por empreendimento e por bairro com conteúdo verdadeiro, Perfil da Empresa impecável e avaliações verdadeiras, para ser encontrado por quem está escolhendo onde morar.
+   - *FAQ:*
+     - Q: O que é SEO para construtoras e incorporadoras? A: Ser encontrado nas buscas por bairro, tipo de imóvel e empreendimento, no Google, no Maps e nas IAs.
+     - Q: Uma página por empreendimento vale a pena? A: Sim, o comprador pesquisa bairro e tipo de imóvel junto, por semanas.
+     - Q: Anunciar tipologia ou diferencial que o projeto não tem? A: Não, só o que o empreendimento realmente entrega.
+     - Q: Comprar avaliações ou oferecer benefício em troca? A: Não, viola as regras do Google.
+     - Q: Dá resultado rápido? A: Não há prazo único; o ciclo de decisão do imóvel é longo.
+
+30. **SEO para lojas e varejo no Brasil: Google, Maps e IAs por produto e bairro** (https://www.omarseo.digital/blog/seo-para-lojas-varejo-brasil)
+   - *TL;DR:* Página por categoria de produto com fotos reais, horários sempre atualizados, Perfil da Empresa impecável e avaliações verdadeiras, para ser a escolha de quem busca comprar no bairro.
+   - *FAQ:*
+     - Q: O que é SEO para lojas e varejo? A: Ser encontrado nas buscas por produto e bairro, no Google, no Maps e nas IAs.
+     - Q: Uma página por categoria vale a pena? A: Sim, o cliente busca o produto junto do bairro, muitas vezes para o mesmo dia.
+     - Q: Anunciar produto ou horário que não cumpre? A: Não, só o que a loja realmente vende e pratica.
+     - Q: Comprar avaliações ou oferecer desconto em troca? A: Não, viola as regras do Google.
+     - Q: Dá resultado rápido? A: Não há prazo único; perfil, horários e avaliações respondem primeiro.
