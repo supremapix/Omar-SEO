@@ -25,6 +25,13 @@ export default function Resultados() {
           usadas como comprovação.
         </p>
       </header>
+      <section id="comfort-divisorias" aria-labelledby="comfort-divisorias-titulo">
+        <p className="eyebrow">PROJETO PUBLICADO · DIVISÓRIAS E FORROS</p>
+        <h2 id="comfort-divisorias-titulo">Comfort Divisórias | Divisórias e forros em Curitiba</h2>
+        <p>Site da Comfort Divisórias, com catálogo de Eucatex, drywall, naval, forros e sancas para Curitiba e região metropolitana. O link mostra o projeto publicado, não uma posição comprovada nas buscas.</p>
+        <a href="https://www.comfortdivisorias.com.br/" target="_blank" rel="noopener noreferrer">Visitar o site Comfort Divisórias</a>
+      </section>
+
       <section id="reformas-pizzoo" aria-labelledby="reformas-pizzoo-titulo">
         <p className="eyebrow">PROJETO PUBLICADO · CONSTRUÇÃO E REFORMAS</p>
         <h2 id="reformas-pizzoo-titulo">Reformas Pizzoo | Gerenciamento de obras</h2>
