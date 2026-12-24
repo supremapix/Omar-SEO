@@ -25,6 +25,13 @@ export default function Resultados() {
           usadas como comprovação.
         </p>
       </header>
+      <section id="reformas-pizzoo" aria-labelledby="reformas-pizzoo-titulo">
+        <p className="eyebrow">PROJETO PUBLICADO · CONSTRUÇÃO E REFORMAS</p>
+        <h2 id="reformas-pizzoo-titulo">Reformas Pizzoo | Gerenciamento de obras</h2>
+        <p>Site da Pizzo Empreiteira em Balneário Camboriú, com reformas, drywall, steel frame e gerenciamento de obras. O link mostra o projeto publicado, não uma posição comprovada nas buscas.</p>
+        <a href="https://reformas.pizzoo.com.br/" target="_blank" rel="noopener noreferrer">Visitar o site Reformas Pizzoo</a>
+      </section>
+
       <section id="bruno-pinturas" aria-labelledby="bruno-pinturas-titulo">
         <p className="eyebrow">PROJETO PUBLICADO · PINTURA PROFISSIONAL</p>
         <h2 id="bruno-pinturas-titulo">Bruno Pinturas | Pintura de alto padrão</h2>
