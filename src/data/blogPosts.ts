@@ -605,5 +605,45 @@ export const blogPosts: BlogPostMeta[] = [
       { question: "Posso comprar avaliações ou oferecer desconto em troca?", answer: "Não. Comprar avaliação ou oferecer benefício em troca viola as regras do Google. Avaliação verdadeira de cliente atendido, respondida uma a uma, vale mais." },
       { question: "SEO para loja dá resultado rápido?", answer: "Não há prazo único. Perfil, horários e avaliações costumam responder primeiro; posição depende da concorrência do bairro, sem promessa." }
     ]
+  },
+  {
+    slug: "seo-para-farmacias-drogarias-brasil",
+    title: "SEO para farmácias e drogarias no Brasil: Google, Maps e IAs por serviço e bairro",
+    description: "SEO para farmácias e drogarias no Brasil: páginas por serviço e bairro, horários reais, Perfil da Empresa completo e avaliações verdadeiras que as IAs citam.",
+    category: "Guia",
+    readTime: 11,
+    keywords: ["SEO para farmácias", "drogaria no Google", "farmácia no Google Maps", "farmácia aberta agora"],
+    tldr: "SEO para farmácias e drogarias é página por serviço e por bairro com informação verdadeira, horários sempre atualizados, Perfil da Empresa impecável e avaliações verdadeiras — para ser a resposta de quem precisa agora, no Google, no Maps e nas IAs.",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+    author: "Omar Skafi",
+    cover: "/covers/seo-para-farmacias-drogarias-brasil.svg",
+    faq: [
+      { question: "O que é SEO para farmácias e drogarias?", answer: "É o trabalho de ser encontrado nas buscas por serviço e bairro: páginas próprias por serviço, Perfil da Empresa completo, horários reais, fotos verdadeiras da loja e avaliações verdadeiras no Google, no Maps e nas IAs." },
+      { question: "Vale a pena uma página por serviço da farmácia?", answer: "Sim, porque o cliente busca o serviço junto do bairro, muitas vezes com urgência. Cada página explica o que a farmácia realmente presta, como funciona e como consultar disponibilidade." },
+      { question: "Posso anunciar plantão, entrega ou serviço que a loja não cumpre sempre?", answer: "Não. Só anuncie horários e serviços que a loja realmente pratica. Prometer no Google o que o balcão desmente destrói a avaliação que sustenta a posição local." },
+      { question: "Posso comprar avaliações ou oferecer benefício em troca?", answer: "Não. Comprar avaliação ou oferecer benefício em troca viola as regras do Google. Avaliação verdadeira de cliente atendido, respondida uma a uma, vale mais." },
+      { question: "SEO para farmácia dá resultado rápido?", answer: "Não há prazo único. Perfil, horários e avaliações costumam responder primeiro; posição depende da concorrência do bairro, sem promessa." }
+    ]
+  },
+  {
+    slug: "seo-para-assistencia-tecnica-celulares-brasil",
+    title: "SEO para assistência técnica e celulares no Brasil: Google, Maps e IAs por serviço e bairro",
+    description: "SEO para assistência técnica de celulares no Brasil: páginas por serviço e bairro, conteúdo técnico em linguagem do cliente, Perfil da Empresa completo e avaliações que as IAs citam.",
+    category: "Guia",
+    readTime: 11,
+    keywords: ["SEO para assistência técnica", "conserto de celular no Google", "assistência técnica no Google Maps", "troca de tela perto de mim"],
+    tldr: "SEO para assistência técnica é página por serviço e por bairro com conteúdo técnico em linguagem do cliente, Perfil da Empresa impecável e avaliações verdadeiras — para ser a escolha de quem quebrou a tela hoje, no Google, no Maps e nas IAs.",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+    author: "Omar Skafi",
+    cover: "/covers/seo-para-assistencia-tecnica-celulares-brasil.svg",
+    faq: [
+      { question: "O que é SEO para assistência técnica?", answer: "É o trabalho de ser encontrado nas buscas por problema, aparelho e bairro: páginas por serviço, Perfil da Empresa completo, fotos reais da loja e da bancada e avaliações verdadeiras no Google, no Maps e nas IAs." },
+      { question: "Vale a pena uma página por serviço de conserto?", answer: "Sim, porque o cliente busca o problema junto do bairro, muitas vezes para resolver no mesmo dia. Cada página explica sintomas, como o diagnóstico funciona e o que levar." },
+      { question: "Posso anunciar prazo ou garantia que a bancada não cumpre sempre?", answer: "Não. Só anuncie serviços, prazos e garantias que a assistência realmente cumpre. Prometer no Google o que a entrega desmente destrói a avaliação que sustenta a posição local." },
+      { question: "Posso comprar avaliações ou oferecer benefício em troca?", answer: "Não. Comprar avaliação ou oferecer benefício em troca viola as regras do Google. Avaliação verdadeira de cliente atendido, respondida uma a uma, vale mais." },
+      { question: "SEO para assistência técnica dá resultado rápido?", answer: "Não há prazo único. Perfil e avaliações costumam responder primeiro; posição depende da concorrência do bairro, sem promessa." }
+    ]
   }
 ];

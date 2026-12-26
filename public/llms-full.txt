@@ -330,3 +330,21 @@
      - Q: Anunciar produto ou horário que não cumpre? A: Não, só o que a loja realmente vende e pratica.
      - Q: Comprar avaliações ou oferecer desconto em troca? A: Não, viola as regras do Google.
      - Q: Dá resultado rápido? A: Não há prazo único; perfil, horários e avaliações respondem primeiro.
+
+31. **SEO para farmácias e drogarias no Brasil: Google, Maps e IAs por serviço e bairro** (https://www.omarseo.digital/blog/seo-para-farmacias-drogarias-brasil)
+   - *TL;DR:* Página por serviço e por bairro com informação verdadeira, horários sempre atualizados, Perfil da Empresa impecável e avaliações verdadeiras, para ser a resposta de quem precisa agora.
+   - *FAQ:*
+     - Q: O que é SEO para farmácias e drogarias? A: Ser encontrado nas buscas por serviço e bairro, no Google, no Maps e nas IAs.
+     - Q: Uma página por serviço vale a pena? A: Sim, o cliente busca o serviço junto do bairro, muitas vezes com urgência.
+     - Q: Anunciar plantão ou entrega que não cumpre? A: Não, só horários e serviços que a loja realmente pratica.
+     - Q: Comprar avaliações ou oferecer benefício em troca? A: Não, viola as regras do Google.
+     - Q: Dá resultado rápido? A: Não há prazo único; perfil, horários e avaliações respondem primeiro.
+
+32. **SEO para assistência técnica e celulares no Brasil: Google, Maps e IAs por serviço e bairro** (https://www.omarseo.digital/blog/seo-para-assistencia-tecnica-celulares-brasil)
+   - *TL;DR:* Página por serviço e por bairro com conteúdo técnico em linguagem do cliente, Perfil da Empresa impecável e avaliações verdadeiras, para ser a escolha de quem quebrou a tela hoje.
+   - *FAQ:*
+     - Q: O que é SEO para assistência técnica? A: Ser encontrado nas buscas por problema, aparelho e bairro, no Google, no Maps e nas IAs.
+     - Q: Uma página por serviço vale a pena? A: Sim, o cliente busca o problema junto do bairro, muitas vezes para o mesmo dia.
+     - Q: Anunciar prazo ou garantia que não cumpre? A: Não, só o que a assistência realmente cumpre.
+     - Q: Comprar avaliações ou oferecer benefício em troca? A: Não, viola as regras do Google.
+     - Q: Dá resultado rápido? A: Não há prazo único; perfil e avaliações respondem primeiro.
